@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://bsy2fmxucumkl"]
+
+[ext_resource type="Script" uid="uid://dtkunc4oxkuk3" path="res://text_label.gd" id="1_ekbei"]
+
+[node name="Text_label" type="RichTextLabel" unique_id=1476590072]
+offset_right = 40.0
+offset_bottom = 40.0
+fit_content = true
+autowrap_mode = 0
+script = ExtResource("1_ekbei")
