@@ -68,7 +68,18 @@ func switch(switched):
 		return aux[0]._open() == car_door
 	else:
 		return selected_door._open() == car_door
+		
+func _reset():
+	selected_door = null
+	goat_door  = null
+	car_door = null
 
+	door_opened = false
+	choice_made = false
+	
+	for door in doors:
+		door._close()
+	
 func _on_button_pressed():
 	if door_opened:
 		return

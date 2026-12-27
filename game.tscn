@@ -1,9 +1,11 @@
 [gd_scene format=3 uid="uid://cbspupepqktnp"]
 
 [ext_resource type="PackedScene" uid="uid://bm88ngtvvb1n7" path="res://doors.tscn" id="1_80nbo"]
+[ext_resource type="Script" uid="uid://ch00ybv8ii4k6" path="res://game.gd" id="1_feb5d"]
 [ext_resource type="PackedScene" uid="uid://bsy2fmxucumkl" path="res://text_label.tscn" id="2_e2o6t"]
 
 [node name="Game" type="Node2D" unique_id=1086401340]
+script = ExtResource("1_feb5d")
 
 [node name="Text" parent="." unique_id=2000205447 instance=ExtResource("2_e2o6t")]
 
@@ -13,6 +15,7 @@ offset_top = 166.99998
 offset_right = 1304.0
 offset_bottom = 713.0
 scale = Vector2(0.5700894, 0.5700894)
+metadata/_edit_use_anchors_ = true
 
 [node name="Button" type="Button" parent="." unique_id=773420660]
 offset_left = 514.0
