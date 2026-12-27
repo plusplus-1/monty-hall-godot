@@ -22,4 +22,22 @@ offset_bottom = 569.0
 mouse_filter = 1
 text = "Open goat"
 
+[node name="Button2" type="Button" parent="." unique_id=1270247573]
+offset_left = 625.0
+offset_top = 540.0
+offset_right = 733.0
+offset_bottom = 571.0
+mouse_filter = 1
+text = "Switch doors"
+
+[node name="Button3" type="Button" parent="." unique_id=32922359]
+offset_left = 751.0
+offset_top = 540.0
+offset_right = 859.0
+offset_bottom = 571.0
+mouse_filter = 1
+text = "Don't switch doors"
+
 [connection signal="pressed" from="Button" to="Doors" method="_on_button_pressed"]
+[connection signal="pressed" from="Button2" to="Doors" method="_on_button_2_pressed"]
+[connection signal="replacing_by" from="Button3" to="Doors" method="_on_button_3_replacing_by"]

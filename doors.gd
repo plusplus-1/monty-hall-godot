@@ -1,9 +1,11 @@
 extends HBoxContainer
 
 var selected_door: Door = null
-var opened_door:Door = null
+var goat_door:Door = null
+var car_door:Door = null
 
 var door_opened: bool = false
+var choice_made:bool = false
 
 @onready var doors: Array= get_tree().get_nodes_in_group("door")
 # Called when the node enters the scene tree for the first time.
@@ -27,7 +29,7 @@ func _on_door_selected(door):
 
 func shuffle_prizes():
 	var car_index = randi_range(0,doors.size()-1)
-	var car_door:Door = doors[car_index]
+	car_door = doors[car_index]
 	car_door.prize = "car"
 	
 	var goat_1 = doors[(car_index + 1) % doors.size()]
@@ -39,16 +41,43 @@ func shuffle_prizes():
 	
 
 func open_goat_door():
+	if selected_door == null:
+		return
 	door_opened = true
 	
 	var goats:Array = get_tree().get_nodes_in_group("goat")
 	
 	if selected_door in goats:
 		goats.erase(selected_door)
-	opened_door = goats.pick_random()._open()
+	goat_door = goats.pick_random()._open()
 
+
+func switch(switched):
+	if not door_opened or choice_made:
+		return
+	
+	
+	choice_made = true
+	
+	var aux = doors
+	aux.pop_at(goat_door.get_index())
+	if switched:
+		
+		aux.pop_at(selected_door.get_index())
+		
+		return aux[0]._open() == car_door
+	else:
+		return selected_door._open() == car_door
 
 func _on_button_pressed():
 	if door_opened:
 		return
 	open_goat_door()
+
+
+func _on_button_2_pressed() -> void:
+	switch(true)
+
+
+func _on_button_3_pressed() -> void:
+	switch(false)

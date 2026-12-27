@@ -61,5 +61,7 @@ func _hide_arrow():
 
 func _open():
 	var tween = create_tween()
-	tween.tween_property(door,"scale",Vector2(-1,1),1)
+	tween.set_ease(Tween.EASE_OUT)
+	tween.set_trans(Tween.TRANS_BOUNCE)
+	tween.tween_property(door,"scale",Vector2(-0.5,1),1)
 	return self
