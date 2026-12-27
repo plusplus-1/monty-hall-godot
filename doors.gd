@@ -2,6 +2,9 @@ extends HBoxContainer
 
 var selected_door: Door = null
 var opened_door:Door = null
+
+var door_opened: bool = false
+
 @onready var doors: Array= get_tree().get_nodes_in_group("door")
 # Called when the node enters the scene tree for the first time.
 func _ready():
@@ -13,6 +16,8 @@ func _ready():
 
 
 func _on_door_selected(door):
+	if door_opened:
+		return
 	selected_door = door
 	print(selected_door)
 	for i in doors:
@@ -34,11 +39,16 @@ func shuffle_prizes():
 	
 
 func open_goat_door():
+	door_opened = true
+	
 	var goats:Array = get_tree().get_nodes_in_group("goat")
+	
 	if selected_door in goats:
 		goats.erase(selected_door)
 	opened_door = goats.pick_random()._open()
 
 
 func _on_button_pressed():
+	if door_opened:
+		return
 	open_goat_door()
