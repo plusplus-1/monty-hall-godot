@@ -4,8 +4,8 @@
 [ext_resource type="Texture2D" uid="uid://c20rgo2qqm5qy" path="res://sprites/door.png" id="2_0phs7"]
 [ext_resource type="Texture2D" uid="uid://h2bqofnt5bpu" path="res://sprites/arrow.png" id="3_0phs7"]
 
-[node name="Door" type="VBoxContainer" unique_id=221794599]
-anchors_preset = -1
+[node name="Door" type="Control" unique_id=285188122]
+layout_mode = 3
 anchor_left = 0.4826389
 anchor_top = 0.4691358
 anchor_right = 0.59375
@@ -21,19 +21,25 @@ script = ExtResource("1_ba8gm")
 metadata/_edit_use_anchors_ = true
 
 [node name="Arrow" type="TextureRect" parent="." unique_id=293481511]
-layout_mode = 2
+layout_mode = 0
+offset_right = 221.0
+offset_bottom = 147.0
+grow_horizontal = 2
 size_flags_vertical = 4
 texture = ExtResource("3_0phs7")
 stretch_mode = 3
 
 [node name="Door" type="TextureRect" parent="." unique_id=1299433355]
 z_index = 2
-layout_mode = 2
+layout_mode = 0
+offset_top = 151.0
+offset_right = 221.0
+offset_bottom = 542.0
 texture = ExtResource("2_0phs7")
 
-[node name="Prize" type="TextureRect" parent="." unique_id=547992446]
+[node name="Prize" type="Sprite2D" parent="." unique_id=859453492]
 z_index = 1
-layout_mode = 2
+position = Vector2(114.00012, 348.99988)
 
 [connection signal="mouse_entered" from="Door" to="." method="_on_door_mouse_entered"]
 [connection signal="mouse_exited" from="Door" to="." method="_on_door_mouse_exited"]

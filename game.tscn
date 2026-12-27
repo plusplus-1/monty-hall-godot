@@ -6,7 +6,7 @@
 
 [node name="Doors" parent="." unique_id=833252768 instance=ExtResource("1_80nbo")]
 offset_left = 291.0
-offset_top = 167.0
+offset_top = 166.99998
 offset_right = 1304.0
 offset_bottom = 713.0
 scale = Vector2(0.5700894, 0.5700894)

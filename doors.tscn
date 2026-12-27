@@ -11,14 +11,17 @@ offset_left = -300.0
 offset_right = 300.0
 offset_bottom = 600.0
 grow_horizontal = 2
-theme_override_constants/separation = 175
+theme_override_constants/separation = 245
 script = ExtResource("1_4ybfh")
 
 [node name="Door1" parent="." unique_id=935700314 instance=ExtResource("2_cb6k2")]
 layout_mode = 2
+size_flags_vertical = 0
 
 [node name="Door2" parent="." unique_id=8480665 instance=ExtResource("2_cb6k2")]
 layout_mode = 2
+size_flags_vertical = 0
 
 [node name="Door3" parent="." unique_id=884456196 instance=ExtResource("2_cb6k2")]
 layout_mode = 2
+size_flags_vertical = 0
