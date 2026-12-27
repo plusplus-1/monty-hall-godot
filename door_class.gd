@@ -42,18 +42,15 @@ func _unhandled_input(event):
 	if event.is_action_pressed("click"):
 		print("click")
 		if mouse_inside:
-			print("asdñkjf")
 			door_selected.emit(self)
 	if event.is_action_pressed("ui_accept"):
 		_open()
 func _on_door_mouse_entered():
 	mouse_inside = true
-	print(name, "entered")
 
 
 func _on_door_mouse_exited():
 	mouse_inside = false
-	print(name, "exited")
 	
 func _show_arrow():
 	arrow.show()
