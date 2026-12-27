@@ -2,9 +2,44 @@
 
 [ext_resource type="Script" uid="uid://dtkunc4oxkuk3" path="res://text_label.gd" id="1_ekbei"]
 
-[node name="Text_label" type="RichTextLabel" unique_id=1476590072]
-offset_right = 40.0
-offset_bottom = 40.0
+[node name="Text" type="Control" unique_id=2000205447]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1152.0
+offset_bottom = 1152.0
+mouse_filter = 1
+
+[node name="Prev" type="Button" parent="." unique_id=719097025]
+layout_mode = 0
+offset_left = 206.0
+offset_top = 177.0
+offset_right = 249.0
+offset_bottom = 208.0
+mouse_filter = 1
+text = "Prev"
+
+[node name="Next" type="Button" parent="." unique_id=1637708185]
+layout_mode = 0
+offset_left = 848.0
+offset_top = 185.0
+offset_right = 893.0
+offset_bottom = 216.0
+mouse_filter = 1
+text = "Next"
+
+[node name="Text_label" type="RichTextLabel" parent="." unique_id=1249118903]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 48.0
+offset_top = 36.0
+offset_right = -81.0
+offset_bottom = 137.0
+grow_horizontal = 2
+offset_transform_enabled = true
+mouse_filter = 1
 fit_content = true
-autowrap_mode = 0
 script = ExtResource("1_ekbei")
+
+[connection signal="pressed" from="Prev" to="Text_label" method="_on_prev_pressed"]
+[connection signal="pressed" from="Next" to="Text_label" method="_on_next_pressed"]
