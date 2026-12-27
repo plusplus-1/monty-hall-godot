@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://cbspupepqktnp"]
+
+[ext_resource type="PackedScene" uid="uid://bm88ngtvvb1n7" path="res://doors.tscn" id="1_80nbo"]
+
+[node name="Game" type="Node2D" unique_id=1086401340]
+
+[node name="Doors" parent="." unique_id=833252768 instance=ExtResource("1_80nbo")]
+offset_left = 339.0
+offset_top = 336.0
+offset_right = 691.0
+offset_bottom = 336.0
+
+[node name="Button" type="Button" parent="." unique_id=773420660]
+offset_left = 514.0
+offset_top = 538.0
+offset_right = 603.0
+offset_bottom = 569.0
+text = "Open goat"
+
+[connection signal="pressed" from="Button" to="Doors" method="_on_button_pressed"]
