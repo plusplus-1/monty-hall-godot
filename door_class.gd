@@ -4,8 +4,27 @@ class_name Door
 signal door_selected(door)
 
 @onready var door = $Door
-@onready var prize = $Prize
+@onready var prize_img:TextureRect = $Prize
 @onready var arrow = $Arrow
+
+const CAR = preload("uid://bxdyfl0tgqbw5")
+const GOAT = preload("uid://b8iuncpatlcw")
+
+
+var prize : String = "goat":
+	set(value): 
+		var img
+		match value:
+			"car":
+				img = CAR
+				self.add_to_group("car")
+			"goat":
+				img = GOAT
+				self.add_to_group("goat")
+			_: 
+				img = GOAT
+				push_error("Prize set to invalid value: %d" %value)
+		prize_img.texture = img
 
 var mouse_inside: bool = false
 

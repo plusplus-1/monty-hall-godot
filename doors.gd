@@ -23,13 +23,14 @@ func _on_door_selected(door):
 func shuffle_prizes():
 	var car_index = randi_range(0,doors.size()-1)
 	var car_door:Door = doors[car_index]
-	car_door.add_to_group("car")
+	car_door.prize = "car"
 	
 	var goat_1 = doors[(car_index + 1) % doors.size()]
 	var goat_2 = doors[(car_index - 1 + doors.size()) % doors.size()]
 	
-	goat_1.add_to_group("goat")
-	goat_2.add_to_group("goat")
+
+	goat_1.prize = "goat"
+	goat_2.prize = "goat"
 	
 
 func open_goat_door():

@@ -5,10 +5,11 @@
 [node name="Game" type="Node2D" unique_id=1086401340]
 
 [node name="Doors" parent="." unique_id=833252768 instance=ExtResource("1_80nbo")]
-offset_left = 339.0
-offset_top = 336.0
-offset_right = 691.0
-offset_bottom = 336.0
+offset_left = 340.0
+offset_top = 227.0
+offset_right = 940.0
+offset_bottom = 227.0
+scale = Vector2(0.5700894, 0.5700894)
 
 [node name="Button" type="Button" parent="." unique_id=773420660]
 offset_left = 514.0
