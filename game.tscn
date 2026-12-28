@@ -86,18 +86,21 @@ RichTextLabel/font_sizes/normal_font_size = 19
 RichTextLabel/fonts/normal_font = ExtResource("4_7jktm")
 
 [node name="Game" type="Node2D" unique_id=1086401340]
-position = Vector2(156, 1)
+position = Vector2(102, 9)
 script = ExtResource("1_feb5d")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1976637049]
-offset_left = -276.0
-offset_top = -155.0
-offset_right = 1433.0
-offset_bottom = 855.0
+offset_left = -162.0
+offset_top = -160.0
+offset_right = 1547.0
+offset_bottom = 850.0
 mouse_filter = 2
 
 [node name="Text" parent="." unique_id=2000205447 instance=ExtResource("2_e2o6t")]
-offset_bottom = 193.0
+offset_left = 114.0
+offset_top = -5.0
+offset_right = 1266.0
+offset_bottom = 188.0
 theme = ExtResource("3_7jktm")
 
 [node name="Doors" parent="." unique_id=833252768 instance=ExtResource("1_80nbo")]
@@ -207,7 +210,7 @@ scale = Vector2(1.6666667, 1.6666666)
 texture = ExtResource("9_vef74")
 
 [node name="Goat3" type="Sprite2D" parent="." unique_id=141289134]
-position = Vector2(556, 327)
+position = Vector2(670, 322)
 scale = Vector2(1.6666667, 1.6666666)
 texture = ExtResource("9_vef74")
 
