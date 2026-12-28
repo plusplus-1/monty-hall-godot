@@ -11,10 +11,10 @@ script = ExtResource("1_feb5d")
 [node name="Text" parent="." unique_id=2000205447 instance=ExtResource("2_e2o6t")]
 
 [node name="Doors" parent="." unique_id=833252768 instance=ExtResource("1_80nbo")]
-offset_left = 374.99997
-offset_top = 174.0
-offset_right = 1388.0
-offset_bottom = 720.0
+offset_left = 322.0
+offset_top = 184.99998
+offset_right = 1122.0
+offset_bottom = 731.0
 scale = Vector2(0.5700894, 0.5700894)
 metadata/_edit_use_anchors_ = true
 
@@ -47,6 +47,7 @@ offset_left = 164.0
 offset_top = 554.0
 offset_right = 204.0
 offset_bottom = 594.0
+mouse_filter = 1
 
 [connection signal="pressed" from="Button" to="Doors" method="_on_button_pressed"]
 [connection signal="pressed" from="Button2" to="Doors" method="_on_button_2_pressed"]

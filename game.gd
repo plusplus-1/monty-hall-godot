@@ -29,6 +29,7 @@ func _run_auto():
 	if running:
 		return
 	running = true
+	doors._disable_anims()
 	doors.shuffle_prizes()
 	doors._on_door_selected(get_tree().get_nodes_in_group("door").pick_random())
 	doors.open_goat_door()
@@ -42,4 +43,6 @@ func _run_auto():
 	if playing:
 		await get_tree().physics_frame
 		_run_auto()
-	
+		return
+	doors._enable_anims()
+	doors.shuffle_prizes()

@@ -10,6 +10,7 @@ signal door_selected(door)
 const CAR = preload("uid://bxdyfl0tgqbw5")
 const GOAT = preload("uid://b8iuncpatlcw")
 
+var animations_disabled = false
 
 var prize : String = "goat":
 	set(value): 
@@ -61,6 +62,8 @@ func _hide_arrow():
 
 
 func _open():
+	if animations_disabled:
+		return self
 	var tween = create_tween()
 	tween.set_ease(Tween.EASE_OUT)
 	tween.set_trans(Tween.TRANS_BOUNCE)
@@ -68,6 +71,8 @@ func _open():
 	return self
 
 func _close():
+	if animations_disabled:
+		return
 	var tween = create_tween()
 	tween.set_ease(Tween.EASE_OUT)
 	tween.set_trans(Tween.TRANS_BOUNCE)

@@ -15,6 +15,13 @@ func _ready():
 		if door in doors and door.has_signal("door_selected"):
 			door.connect("door_selected", _on_door_selected)
 
+func _disable_anims():
+	for door in doors:
+		door.animations_disabled = true
+	
+func _enable_anims():
+	for door in doors:
+		door.animations_disabled = false
 
 
 func _on_door_selected(door):
