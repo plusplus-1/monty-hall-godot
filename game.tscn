@@ -100,6 +100,7 @@ offset_bottom = 193.0
 theme = ExtResource("3_7jktm")
 
 [node name="Doors" parent="." unique_id=833252768 instance=ExtResource("1_80nbo")]
+visible = false
 offset_left = 293.0
 offset_top = 221.0
 offset_right = 1093.0
@@ -204,10 +205,16 @@ position = Vector2(560, 428.00003)
 scale = Vector2(1.6666667, 1.6666666)
 texture = ExtResource("9_vef74")
 
+[node name="Goat3" type="Sprite2D" parent="." unique_id=141289134]
+position = Vector2(556, 327)
+scale = Vector2(1.6666667, 1.6666666)
+texture = ExtResource("9_vef74")
+
 [node name="End" parent="." unique_id=1874946372 instance=ExtResource("10_hve3p")]
 visible = false
 
 [node name="start_text" type="RichTextLabel" parent="." unique_id=1431974117]
+visible = false
 offset_left = 175.0
 offset_top = 408.0
 offset_right = 947.0

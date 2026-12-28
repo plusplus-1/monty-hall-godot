@@ -14,15 +14,17 @@ signal reset
 
 var actions:Array[Callable]=[
 	func():
-		$start_text.show()
+		$Goat3.show()
+		#$start_text.show()
 		$Text.get_child(0).hide()
 		$Text.get_child(1).hide()
 		create_tween().tween_property(text,"scale",Vector2.ONE*2,0.2)
-		create_tween().tween_property(text,"global_position",get_viewport_rect().get_center()-Vector2(400,100),0.2)
+		create_tween().tween_property(text,"global_position",get_viewport_rect().get_center()-Vector2(400,250),0.2)
 		doors.hide()
 		for door in get_tree().get_nodes_in_group("door"):
 			door._close(),
 	func():
+		$Goat3.hide()
 		$start_text.hide()
 		create_tween().tween_property(text,"scale",Vector2.ONE,0.2)
 		await create_tween().tween_property(text,"global_position",og_pos,0.2).finished
