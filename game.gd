@@ -7,7 +7,7 @@ extends Node2D
 
 @onready var og_pos = text.global_position
 var page_index = 0
-
+signal goat_pressed
 var actions:Array[Callable]=[
 	func():
 		$Text.get_child(0).hide()
@@ -55,9 +55,21 @@ var actions:Array[Callable]=[
 	func(): doors.car_door._open(),
 	func(): 
 		doors._reset()
+		doors.shuffle_prizes()
+		doors._on_door_selected(get_tree().get_nodes_in_group("car")[0]._open())
+		await goat_pressed
+		await get_tree().create_timer(1).timeout
+		doors._open_all()
 		,
 	func(): pass,
-	func(): pass,
+	func():
+		doors._reset()
+		doors.shuffle_prizes()
+		await goat_pressed
+		$Goat.hide()
+		$Switch.show()
+		$Stay.show()
+		,
 	func(): pass,
 	func(): pass,
 	func(): pass,
@@ -133,3 +145,8 @@ func _on_doors_door_selected() -> void:
 		doors.open_goat_door()
 		$Switch.show()
 		$Stay.show()
+
+
+func _on_doors_goat_opened() -> void:
+	goat_pressed.emit()
+	

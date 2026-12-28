@@ -4,6 +4,7 @@ var selected_door: Door = null
 var goat_door:Door = null
 var car_door:Door = null
 
+signal goat_opened
 var door_opened: bool = false
 var choice_made:bool = false
 
@@ -60,8 +61,7 @@ func open_goat_door():
 	if selected_door in goats:
 		goats.erase(selected_door)
 	goat_door = goats.pick_random()._open()
-
-
+	goat_opened.emit()
 func switch(switched):
 	if not door_opened or choice_made:
 		return
@@ -110,6 +110,7 @@ func _on_button_2_pressed() -> void:
 
 func _on_button_3_pressed() -> void:
 	switch(false)
+
 func _open_all():
 	for i in doors:
 		i._open()

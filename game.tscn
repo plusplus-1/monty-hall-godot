@@ -73,6 +73,7 @@ mouse_filter = 1
 theme = ExtResource("3_7jktm")
 
 [connection signal="door_selected" from="Doors" to="." method="_on_doors_door_selected"]
+[connection signal="goat_opened" from="Doors" to="." method="_on_doors_goat_opened"]
 [connection signal="pressed" from="Goat" to="Doors" method="_on_button_pressed"]
 [connection signal="pressed" from="Switch" to="Doors" method="_on_button_2_pressed"]
 [connection signal="pressed" from="Stay" to="Doors" method="_on_button_3_pressed"]
