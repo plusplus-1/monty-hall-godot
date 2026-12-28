@@ -86,7 +86,7 @@ RichTextLabel/font_sizes/normal_font_size = 19
 RichTextLabel/fonts/normal_font = ExtResource("4_7jktm")
 
 [node name="Game" type="Node2D" unique_id=1086401340]
-position = Vector2(37, 4)
+position = Vector2(156, 1)
 script = ExtResource("1_feb5d")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1976637049]
