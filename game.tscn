@@ -9,6 +9,13 @@
 [node name="Game" type="Node2D" unique_id=1086401340]
 script = ExtResource("1_feb5d")
 
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1976637049]
+offset_left = -214.0
+offset_top = -114.0
+offset_right = 1495.0
+offset_bottom = 896.0
+mouse_filter = 2
+
 [node name="Text" parent="." unique_id=2000205447 instance=ExtResource("2_e2o6t")]
 offset_bottom = 193.0
 theme = ExtResource("3_7jktm")
@@ -23,32 +30,35 @@ scale = Vector2(0.5700894, 0.5700894)
 theme = ExtResource("3_7jktm")
 metadata/_edit_use_anchors_ = true
 
-[node name="Button" type="Button" parent="." unique_id=773420660]
+[node name="Goat" type="Button" parent="." unique_id=773420660]
 visible = false
-offset_left = 514.0
-offset_top = 538.0
-offset_right = 603.0
-offset_bottom = 569.0
+offset_left = 497.00006
+offset_top = 526.00006
+offset_right = 586.00006
+offset_bottom = 557.00006
+scale = Vector2(1.2741481, 1.2741481)
 mouse_filter = 1
 theme = ExtResource("3_7jktm")
 text = "Open goat"
 
-[node name="Button2" type="Button" parent="." unique_id=1270247573]
+[node name="Switch" type="Button" parent="." unique_id=1270247573]
 visible = false
-offset_left = 625.0
-offset_top = 540.0
-offset_right = 733.0
-offset_bottom = 571.0
+offset_left = 423.0
+offset_top = 525.0
+offset_right = 531.0
+offset_bottom = 556.0
+scale = Vector2(1.3075418, 1.3075418)
 mouse_filter = 1
 theme = ExtResource("3_7jktm")
 text = "Switch doors"
 
-[node name="Button3" type="Button" parent="." unique_id=32922359]
+[node name="Stay" type="Button" parent="." unique_id=32922359]
 visible = false
-offset_left = 751.0
-offset_top = 540.0
-offset_right = 859.0
-offset_bottom = 571.0
+offset_left = 595.0
+offset_top = 525.0
+offset_right = 719.0
+offset_bottom = 556.0
+scale = Vector2(1.3075418, 1.3075418)
 mouse_filter = 1
 theme = ExtResource("3_7jktm")
 text = "Don't switch doors"
@@ -62,7 +72,8 @@ offset_bottom = 594.0
 mouse_filter = 1
 theme = ExtResource("3_7jktm")
 
-[connection signal="pressed" from="Button" to="Doors" method="_on_button_pressed"]
-[connection signal="pressed" from="Button2" to="Doors" method="_on_button_2_pressed"]
-[connection signal="pressed" from="Button3" to="Doors" method="_on_button_3_pressed"]
-[connection signal="replacing_by" from="Button3" to="Doors" method="_on_button_3_replacing_by"]
+[connection signal="door_selected" from="Doors" to="." method="_on_doors_door_selected"]
+[connection signal="pressed" from="Goat" to="Doors" method="_on_button_pressed"]
+[connection signal="pressed" from="Switch" to="Doors" method="_on_button_2_pressed"]
+[connection signal="pressed" from="Stay" to="Doors" method="_on_button_3_pressed"]
+[connection signal="replacing_by" from="Stay" to="Doors" method="_on_button_3_replacing_by"]

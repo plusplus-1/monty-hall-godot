@@ -9,6 +9,7 @@ signal text_changed(index)
 var index: int = 0:
 	set(value):
 		index = clamp(value,0,paragraphs.size() - 1)
+		update_text()
 # Called when the node enters the scene tree for the first time.
 
 @onready var modulate_og = modulate
@@ -37,8 +38,6 @@ func update_text():
 	
 func _on_next_pressed() -> void:
 	index += 1
-	update_text()
 
 func _on_prev_pressed() -> void:
 	index -= 1
-	update_text()

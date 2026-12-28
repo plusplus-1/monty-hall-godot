@@ -12,19 +12,19 @@ mouse_filter = 1
 
 [node name="Prev" type="Button" parent="." unique_id=719097025]
 layout_mode = 0
-offset_left = 206.0
-offset_top = 177.0
-offset_right = 249.0
-offset_bottom = 208.0
+offset_left = 26.0
+offset_top = 251.0
+offset_right = 69.0
+offset_bottom = 282.0
 mouse_filter = 1
 text = "Prev"
 
 [node name="Next" type="Button" parent="." unique_id=1637708185]
 layout_mode = 0
-offset_left = 848.0
-offset_top = 185.0
-offset_right = 893.0
-offset_bottom = 216.0
+offset_left = 1086.0
+offset_top = 256.0
+offset_right = 1131.0
+offset_bottom = 287.0
 mouse_filter = 1
 text = "Next"
 

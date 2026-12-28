@@ -7,6 +7,8 @@ var car_door:Door = null
 var door_opened: bool = false
 var choice_made:bool = false
 
+signal door_selected
+
 @onready var doors: Array= get_tree().get_nodes_in_group("door")
 # Called when the node enters the scene tree for the first time.
 func _ready():
@@ -32,6 +34,7 @@ func _on_door_selected(door):
 	for i in doors:
 		i._hide_arrow()
 	selected_door._show_arrow()
+	door_selected.emit()
 
 
 func shuffle_prizes():
@@ -85,6 +88,9 @@ func _reset():
 	door_opened = false
 	choice_made = false
 	
+	for i in get_tree().get_nodes_in_group("door"):
+			i._hide_arrow()
+			i._close()
 	shuffle_prizes()
 	
 	for door in doors:
@@ -104,3 +110,12 @@ func _on_button_2_pressed() -> void:
 
 func _on_button_3_pressed() -> void:
 	switch(false)
+func _open_all():
+	for i in doors:
+		i._open()
+func _close_all():
+	for i in doors:
+		i._close()
+func _hide_arrows():
+	for i in doors:
+		i._hide_arrow()
