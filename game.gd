@@ -19,7 +19,7 @@ var actions:Array[Callable]=[
 		$Text.get_child(0).hide()
 		$Text.get_child(1).hide()
 		create_tween().tween_property(text,"scale",Vector2.ONE*2,0.2)
-		create_tween().tween_property(text,"global_position",get_viewport_rect().get_center()-Vector2(400,250),0.2)
+		create_tween().tween_property(text,"global_position",$Camera2D.global_position-Vector2(400,250),0.2)
 		doors.hide()
 		for door in get_tree().get_nodes_in_group("door"):
 			door._close(),
