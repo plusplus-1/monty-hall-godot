@@ -7,7 +7,11 @@ extends Node2D
 
 @onready var og_pos = text.global_position
 var page_index = 0
+
 signal goat_pressed
+signal chosen
+signal reset
+
 var actions:Array[Callable]=[
 	func():
 		$Text.get_child(0).hide()
@@ -58,26 +62,80 @@ var actions:Array[Callable]=[
 		doors.shuffle_prizes()
 		doors._on_door_selected(get_tree().get_nodes_in_group("car")[0]._open())
 		await goat_pressed
+		if page_index != 10:
+			return
 		await get_tree().create_timer(1).timeout
 		doors._open_all()
 		,
 	func(): pass,
 	func():
+		_reset_count()
+		$Start.hide()
+		$Stop.hide()
+		$GraphPercentage.hide()
 		doors._reset()
 		doors.shuffle_prizes()
+		$Goat.show()
 		await goat_pressed
+		if page_index != 12:
+			return
 		$Goat.hide()
 		$Switch.show()
 		$Stay.show()
+		await chosen
+		if page_index != 12:
+			return
+		$Switch.hide()
+		$Stay.hide()
+		$Reset.show()
+		await reset
+		if page_index == 12:
+			$Reset.hide()
+			actions[12].call()
 		,
+	func():
+		$LotsDoors.hide()
+		$Goat.hide()
+		$Switch.hide()
+		$Stay.hide()
+		$Reset.hide()
+		$GraphPercentage.show()
+		$Start.show()
+		$Stop.show()
+		doors._reset()
+		
+		,
+	func():
+		_reset_count()
+		$Start.hide()
+		$Stop.hide()
+		$GraphPercentage.hide()
+		doors.hide()
+		$LotsDoors.show(),
 	func(): pass,
+	func():
+		$LotsDoors.show()
+		$Car.hide()
+		,
+	func():
+		$LotsDoors.hide()
+		$Car.show(),
 	func(): pass,
-	func(): pass,
-	func(): pass,
-	func(): pass,
-	func(): pass,
-	func(): pass,
-	func(): pass,
+	func(): 
+		$Car.show()
+		$Goat2.hide(),
+	func(): 
+		$Car.hide()
+		$Goat2.show(),
+	func(): pass ,
+	func(): 
+		$Goat2.show()
+		$End.hide()
+		$Text/Next.show(),
+	func(): 
+		$Goat2.hide()
+		$Text/Next.hide()
+		$End.show(),
 	func(): pass,
 	]
 
@@ -97,11 +155,6 @@ func _ready() -> void:
 func _unhandled_input(event: InputEvent) -> void:
 	if event.is_action_pressed("ui_accept") and first_slide:
 		text.index +=1
-	if event.is_action_pressed("ui_left"):
-		playing = true
-		_run_auto()
-	elif event.is_action_pressed("ui_right"):
-		playing = false
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 
@@ -129,6 +182,7 @@ func _run_auto():
 	doors._enable_anims()
 	doors.shuffle_prizes()
 	doors.mouse_filter=Control.MOUSE_FILTER_PASS
+	_reset_count()
 
 
 func _on_text_changed(index):
@@ -150,3 +204,27 @@ func _on_doors_door_selected() -> void:
 func _on_doors_goat_opened() -> void:
 	goat_pressed.emit()
 	
+
+
+func _on_doors_chosen() -> void:
+	chosen.emit()
+
+
+func _on_reset_pressed() -> void:
+	doors._reset()
+	doors.shuffle_prizes()
+	reset.emit()
+
+
+func _on_start_pressed() -> void:
+	playing = true
+	_run_auto()
+		
+func _on_stop_pressed() -> void:
+	playing = false
+	
+func _reset_count():
+	playing = false
+	switch_count = 0
+	stay_count = 0
+	count = 0

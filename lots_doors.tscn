@@ -1,0 +1,3524 @@
+[gd_scene format=3 uid="uid://dm6sgyix3nhcv"]
+
+[ext_resource type="Texture2D" uid="uid://c20rgo2qqm5qy" path="res://sprites/door.png" id="1_m0bit"]
+
+[node name="LotsDoors" type="Node2D" unique_id=960594267]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1155665279]
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=1636873110]
+position = Vector2(236, 1)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D3" type="Sprite2D" parent="." unique_id=1363598955]
+position = Vector2(236, 1)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D4" type="Sprite2D" parent="." unique_id=481509984]
+position = Vector2(472.5, -3.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D5" type="Sprite2D" parent="." unique_id=1318749179]
+position = Vector2(708.5, -2.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D6" type="Sprite2D" parent="." unique_id=68393688]
+position = Vector2(948.5, -7.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D7" type="Sprite2D" parent="." unique_id=2016453743]
+position = Vector2(1184.5, -6.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D8" type="Sprite2D" parent="." unique_id=1432296201]
+position = Vector2(16.5, 405)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D9" type="Sprite2D" parent="." unique_id=1618857190]
+position = Vector2(252.5, 406)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D10" type="Sprite2D" parent="." unique_id=123765079]
+position = Vector2(489, 401.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D11" type="Sprite2D" parent="." unique_id=515287628]
+position = Vector2(725, 402.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D12" type="Sprite2D" parent="." unique_id=660224315]
+position = Vector2(965, 397.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D13" type="Sprite2D" parent="." unique_id=737348497]
+position = Vector2(1201, 398.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D14" type="Sprite2D" parent="." unique_id=269928365]
+position = Vector2(16.5, 405)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D15" type="Sprite2D" parent="." unique_id=118510296]
+position = Vector2(252.5, 406)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D16" type="Sprite2D" parent="." unique_id=1216089376]
+position = Vector2(489, 401.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D17" type="Sprite2D" parent="." unique_id=1445408365]
+position = Vector2(725, 402.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D18" type="Sprite2D" parent="." unique_id=524579694]
+position = Vector2(965, 397.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D19" type="Sprite2D" parent="." unique_id=274562045]
+position = Vector2(1201, 398.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D20" type="Sprite2D" parent="." unique_id=1557713717]
+position = Vector2(20.5, 827)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D21" type="Sprite2D" parent="." unique_id=982506167]
+position = Vector2(256.5, 828)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D22" type="Sprite2D" parent="." unique_id=1128703966]
+position = Vector2(493, 823.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D23" type="Sprite2D" parent="." unique_id=1332512268]
+position = Vector2(729, 824.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D24" type="Sprite2D" parent="." unique_id=1480555363]
+position = Vector2(969, 819.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D25" type="Sprite2D" parent="." unique_id=257292880]
+position = Vector2(1205, 820.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D26" type="Sprite2D" parent="." unique_id=1635859331]
+position = Vector2(20.5, 827)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D27" type="Sprite2D" parent="." unique_id=1003868208]
+position = Vector2(256.5, 828)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D28" type="Sprite2D" parent="." unique_id=1176817423]
+position = Vector2(493, 823.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D29" type="Sprite2D" parent="." unique_id=341557956]
+position = Vector2(729, 824.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D30" type="Sprite2D" parent="." unique_id=1721898172]
+position = Vector2(969, 819.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D31" type="Sprite2D" parent="." unique_id=1641385191]
+position = Vector2(1205, 820.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D32" type="Sprite2D" parent="." unique_id=1994568698]
+position = Vector2(33.5, 1253)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D33" type="Sprite2D" parent="." unique_id=664158565]
+position = Vector2(269.5, 1254)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D34" type="Sprite2D" parent="." unique_id=25170208]
+position = Vector2(506, 1249.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D35" type="Sprite2D" parent="." unique_id=647186898]
+position = Vector2(742, 1250.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D36" type="Sprite2D" parent="." unique_id=1786878379]
+position = Vector2(982, 1245.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D37" type="Sprite2D" parent="." unique_id=535296000]
+position = Vector2(1218, 1246.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D38" type="Sprite2D" parent="." unique_id=1606370258]
+position = Vector2(33.5, 1253)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D39" type="Sprite2D" parent="." unique_id=1133910155]
+position = Vector2(269.5, 1254)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D40" type="Sprite2D" parent="." unique_id=1994848239]
+position = Vector2(506, 1249.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D41" type="Sprite2D" parent="." unique_id=468762287]
+position = Vector2(742, 1250.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D42" type="Sprite2D" parent="." unique_id=1446992017]
+position = Vector2(982, 1245.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D43" type="Sprite2D" parent="." unique_id=366962813]
+position = Vector2(1218, 1246.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D44" type="Sprite2D" parent="." unique_id=220740936]
+position = Vector2(33.5, 1658)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D45" type="Sprite2D" parent="." unique_id=665064150]
+position = Vector2(269.5, 1659)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D46" type="Sprite2D" parent="." unique_id=890777666]
+position = Vector2(506, 1654.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D47" type="Sprite2D" parent="." unique_id=1363243627]
+position = Vector2(742, 1655.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D48" type="Sprite2D" parent="." unique_id=203446685]
+position = Vector2(982, 1650.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D49" type="Sprite2D" parent="." unique_id=112218919]
+position = Vector2(1218, 1651.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D50" type="Sprite2D" parent="." unique_id=135952014]
+position = Vector2(33.5, 1658)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D51" type="Sprite2D" parent="." unique_id=1535227459]
+position = Vector2(269.5, 1659)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D52" type="Sprite2D" parent="." unique_id=1430340215]
+position = Vector2(506, 1654.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D53" type="Sprite2D" parent="." unique_id=1667210007]
+position = Vector2(742, 1655.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D54" type="Sprite2D" parent="." unique_id=261098142]
+position = Vector2(982, 1650.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D55" type="Sprite2D" parent="." unique_id=1145032963]
+position = Vector2(1218, 1651.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D56" type="Sprite2D" parent="." unique_id=754330751]
+position = Vector2(1420.5, -10)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D57" type="Sprite2D" parent="." unique_id=177400119]
+position = Vector2(1656.5, -9)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D58" type="Sprite2D" parent="." unique_id=1659006118]
+position = Vector2(1656.5, -9)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D59" type="Sprite2D" parent="." unique_id=1308613012]
+position = Vector2(1893, -13.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D60" type="Sprite2D" parent="." unique_id=414265358]
+position = Vector2(2129, -12.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D61" type="Sprite2D" parent="." unique_id=674242292]
+position = Vector2(2369, -17.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D62" type="Sprite2D" parent="." unique_id=1250444343]
+position = Vector2(2605, -16.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D63" type="Sprite2D" parent="." unique_id=1377860630]
+position = Vector2(1437, 395)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D64" type="Sprite2D" parent="." unique_id=405338117]
+position = Vector2(1673, 396)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D65" type="Sprite2D" parent="." unique_id=1045551189]
+position = Vector2(1909.5, 391.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D66" type="Sprite2D" parent="." unique_id=1154237150]
+position = Vector2(2145.5, 392.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D67" type="Sprite2D" parent="." unique_id=1931066315]
+position = Vector2(2385.5, 387.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D68" type="Sprite2D" parent="." unique_id=1849451799]
+position = Vector2(2621.5, 388.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D69" type="Sprite2D" parent="." unique_id=1077753197]
+position = Vector2(1437, 395)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D70" type="Sprite2D" parent="." unique_id=1289177955]
+position = Vector2(1673, 396)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D71" type="Sprite2D" parent="." unique_id=820245479]
+position = Vector2(1909.5, 391.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D72" type="Sprite2D" parent="." unique_id=709251051]
+position = Vector2(2145.5, 392.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D73" type="Sprite2D" parent="." unique_id=341580929]
+position = Vector2(2385.5, 387.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D74" type="Sprite2D" parent="." unique_id=150645061]
+position = Vector2(2621.5, 388.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D75" type="Sprite2D" parent="." unique_id=561272142]
+position = Vector2(1441, 817)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D76" type="Sprite2D" parent="." unique_id=803397243]
+position = Vector2(1677, 818)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D77" type="Sprite2D" parent="." unique_id=1870965251]
+position = Vector2(1913.5, 813.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D78" type="Sprite2D" parent="." unique_id=1381584311]
+position = Vector2(2149.5, 814.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D79" type="Sprite2D" parent="." unique_id=688209365]
+position = Vector2(2389.5, 809.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D80" type="Sprite2D" parent="." unique_id=860285199]
+position = Vector2(2625.5, 810.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D81" type="Sprite2D" parent="." unique_id=777834588]
+position = Vector2(1441, 817)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D82" type="Sprite2D" parent="." unique_id=2054051867]
+position = Vector2(1677, 818)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D83" type="Sprite2D" parent="." unique_id=1182722400]
+position = Vector2(1913.5, 813.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D84" type="Sprite2D" parent="." unique_id=733137881]
+position = Vector2(2149.5, 814.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D85" type="Sprite2D" parent="." unique_id=477574084]
+position = Vector2(2389.5, 809.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D86" type="Sprite2D" parent="." unique_id=176066868]
+position = Vector2(2625.5, 810.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D87" type="Sprite2D" parent="." unique_id=303000397]
+position = Vector2(1454, 1243)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D88" type="Sprite2D" parent="." unique_id=831202442]
+position = Vector2(1690, 1244)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D89" type="Sprite2D" parent="." unique_id=1265798533]
+position = Vector2(1926.5, 1239.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D90" type="Sprite2D" parent="." unique_id=588531471]
+position = Vector2(2162.5, 1240.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D91" type="Sprite2D" parent="." unique_id=1382369260]
+position = Vector2(2402.5, 1235.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D92" type="Sprite2D" parent="." unique_id=2113254996]
+position = Vector2(2638.5, 1236.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D93" type="Sprite2D" parent="." unique_id=745529525]
+position = Vector2(1454, 1243)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D94" type="Sprite2D" parent="." unique_id=372525282]
+position = Vector2(1690, 1244)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D95" type="Sprite2D" parent="." unique_id=721854637]
+position = Vector2(1926.5, 1239.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D96" type="Sprite2D" parent="." unique_id=1341077059]
+position = Vector2(2162.5, 1240.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D97" type="Sprite2D" parent="." unique_id=1367246940]
+position = Vector2(2402.5, 1235.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D98" type="Sprite2D" parent="." unique_id=1152513170]
+position = Vector2(2638.5, 1236.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D99" type="Sprite2D" parent="." unique_id=891871631]
+position = Vector2(1454, 1648)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D100" type="Sprite2D" parent="." unique_id=1476698194]
+position = Vector2(1690, 1649)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D101" type="Sprite2D" parent="." unique_id=1396226550]
+position = Vector2(1926.5, 1644.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D102" type="Sprite2D" parent="." unique_id=426173934]
+position = Vector2(2162.5, 1645.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D103" type="Sprite2D" parent="." unique_id=801165925]
+position = Vector2(2402.5, 1640.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D104" type="Sprite2D" parent="." unique_id=1452783905]
+position = Vector2(2638.5, 1641.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D105" type="Sprite2D" parent="." unique_id=1045729137]
+position = Vector2(1454, 1648)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D106" type="Sprite2D" parent="." unique_id=204205462]
+position = Vector2(1690, 1649)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D107" type="Sprite2D" parent="." unique_id=1051483782]
+position = Vector2(1926.5, 1644.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D108" type="Sprite2D" parent="." unique_id=1049529847]
+position = Vector2(2162.5, 1645.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D109" type="Sprite2D" parent="." unique_id=1178232019]
+position = Vector2(2402.5, 1640.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D110" type="Sprite2D" parent="." unique_id=1716639616]
+position = Vector2(2638.5, 1641.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D111" type="Sprite2D" parent="." unique_id=163049306]
+position = Vector2(2855.5, -20)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D112" type="Sprite2D" parent="." unique_id=729587868]
+position = Vector2(3091.5, -19)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D113" type="Sprite2D" parent="." unique_id=1803372367]
+position = Vector2(3091.5, -19)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D114" type="Sprite2D" parent="." unique_id=930318050]
+position = Vector2(3328, -23.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D115" type="Sprite2D" parent="." unique_id=1619921926]
+position = Vector2(3564, -22.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D116" type="Sprite2D" parent="." unique_id=1363877311]
+position = Vector2(3804, -27.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D117" type="Sprite2D" parent="." unique_id=423639566]
+position = Vector2(4040, -26.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D118" type="Sprite2D" parent="." unique_id=739716208]
+position = Vector2(2872, 385)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D119" type="Sprite2D" parent="." unique_id=1114169989]
+position = Vector2(3108, 386)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D120" type="Sprite2D" parent="." unique_id=1951661743]
+position = Vector2(3344.5, 381.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D121" type="Sprite2D" parent="." unique_id=992741844]
+position = Vector2(3580.5, 382.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D122" type="Sprite2D" parent="." unique_id=2079159386]
+position = Vector2(3820.5, 377.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D123" type="Sprite2D" parent="." unique_id=852313673]
+position = Vector2(4056.5, 378.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D124" type="Sprite2D" parent="." unique_id=2054512162]
+position = Vector2(2872, 385)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D125" type="Sprite2D" parent="." unique_id=1019492880]
+position = Vector2(3108, 386)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D126" type="Sprite2D" parent="." unique_id=1701670013]
+position = Vector2(3344.5, 381.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D127" type="Sprite2D" parent="." unique_id=311696875]
+position = Vector2(3580.5, 382.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D128" type="Sprite2D" parent="." unique_id=1082127128]
+position = Vector2(3820.5, 377.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D129" type="Sprite2D" parent="." unique_id=1323354058]
+position = Vector2(4056.5, 378.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D130" type="Sprite2D" parent="." unique_id=632874371]
+position = Vector2(2876, 807)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D131" type="Sprite2D" parent="." unique_id=1393309414]
+position = Vector2(3112, 808)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D132" type="Sprite2D" parent="." unique_id=434119029]
+position = Vector2(3348.5, 803.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D133" type="Sprite2D" parent="." unique_id=1415817434]
+position = Vector2(3584.5, 804.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D134" type="Sprite2D" parent="." unique_id=1093380133]
+position = Vector2(3824.5, 799.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D135" type="Sprite2D" parent="." unique_id=2064447692]
+position = Vector2(4060.5, 800.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D136" type="Sprite2D" parent="." unique_id=679438421]
+position = Vector2(2876, 807)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D137" type="Sprite2D" parent="." unique_id=1416516736]
+position = Vector2(3112, 808)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D138" type="Sprite2D" parent="." unique_id=802413550]
+position = Vector2(3348.5, 803.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D139" type="Sprite2D" parent="." unique_id=1232075838]
+position = Vector2(3584.5, 804.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D140" type="Sprite2D" parent="." unique_id=1238820869]
+position = Vector2(3824.5, 799.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D141" type="Sprite2D" parent="." unique_id=794795436]
+position = Vector2(4060.5, 800.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D142" type="Sprite2D" parent="." unique_id=211077453]
+position = Vector2(2889, 1233)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D143" type="Sprite2D" parent="." unique_id=888750357]
+position = Vector2(3125, 1234)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D144" type="Sprite2D" parent="." unique_id=986489028]
+position = Vector2(3361.5, 1229.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D145" type="Sprite2D" parent="." unique_id=1047080858]
+position = Vector2(3597.5, 1230.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D146" type="Sprite2D" parent="." unique_id=1539362282]
+position = Vector2(3837.5, 1225.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D147" type="Sprite2D" parent="." unique_id=2098580780]
+position = Vector2(4073.5, 1226.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D148" type="Sprite2D" parent="." unique_id=1808706923]
+position = Vector2(2889, 1233)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D149" type="Sprite2D" parent="." unique_id=367547974]
+position = Vector2(3125, 1234)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D150" type="Sprite2D" parent="." unique_id=1223138796]
+position = Vector2(3361.5, 1229.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D151" type="Sprite2D" parent="." unique_id=764154704]
+position = Vector2(3597.5, 1230.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D152" type="Sprite2D" parent="." unique_id=356920610]
+position = Vector2(3837.5, 1225.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D153" type="Sprite2D" parent="." unique_id=2105323657]
+position = Vector2(4073.5, 1226.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D154" type="Sprite2D" parent="." unique_id=1339199230]
+position = Vector2(2889, 1638)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D155" type="Sprite2D" parent="." unique_id=1559184219]
+position = Vector2(3125, 1639)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D156" type="Sprite2D" parent="." unique_id=1616816603]
+position = Vector2(3361.5, 1634.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D157" type="Sprite2D" parent="." unique_id=11693005]
+position = Vector2(3597.5, 1635.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D158" type="Sprite2D" parent="." unique_id=2037298690]
+position = Vector2(3837.5, 1630.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D159" type="Sprite2D" parent="." unique_id=212095099]
+position = Vector2(4073.5, 1631.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D160" type="Sprite2D" parent="." unique_id=763736024]
+position = Vector2(2889, 1638)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D161" type="Sprite2D" parent="." unique_id=1482577900]
+position = Vector2(3125, 1639)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D162" type="Sprite2D" parent="." unique_id=1964799735]
+position = Vector2(3361.5, 1634.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D163" type="Sprite2D" parent="." unique_id=2117508418]
+position = Vector2(3597.5, 1635.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D164" type="Sprite2D" parent="." unique_id=176737186]
+position = Vector2(3837.5, 1630.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D165" type="Sprite2D" parent="." unique_id=1469083526]
+position = Vector2(4073.5, 1631.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D166" type="Sprite2D" parent="." unique_id=1751064132]
+position = Vector2(4276, -30)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D167" type="Sprite2D" parent="." unique_id=794577981]
+position = Vector2(4512, -29)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D168" type="Sprite2D" parent="." unique_id=1181020485]
+position = Vector2(4512, -29)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D169" type="Sprite2D" parent="." unique_id=601300678]
+position = Vector2(4748.5, -33.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D170" type="Sprite2D" parent="." unique_id=1038227230]
+position = Vector2(4984.5, -32.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D171" type="Sprite2D" parent="." unique_id=669819239]
+position = Vector2(5224.5, -37.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D172" type="Sprite2D" parent="." unique_id=240544087]
+position = Vector2(5460.5, -36.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D173" type="Sprite2D" parent="." unique_id=1078280640]
+position = Vector2(4292.5, 375)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D174" type="Sprite2D" parent="." unique_id=394636664]
+position = Vector2(4528.5, 376)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D175" type="Sprite2D" parent="." unique_id=326568442]
+position = Vector2(4765, 371.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D176" type="Sprite2D" parent="." unique_id=709137498]
+position = Vector2(5001, 372.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D177" type="Sprite2D" parent="." unique_id=915173420]
+position = Vector2(5241, 367.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D178" type="Sprite2D" parent="." unique_id=1754463122]
+position = Vector2(5477, 368.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D179" type="Sprite2D" parent="." unique_id=1698451620]
+position = Vector2(4292.5, 375)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D180" type="Sprite2D" parent="." unique_id=725168143]
+position = Vector2(4528.5, 376)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D181" type="Sprite2D" parent="." unique_id=174578045]
+position = Vector2(4765, 371.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D182" type="Sprite2D" parent="." unique_id=1716705206]
+position = Vector2(5001, 372.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D183" type="Sprite2D" parent="." unique_id=1133848986]
+position = Vector2(5241, 367.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D184" type="Sprite2D" parent="." unique_id=1670921596]
+position = Vector2(5477, 368.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D185" type="Sprite2D" parent="." unique_id=1996698868]
+position = Vector2(4296.5, 797)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D186" type="Sprite2D" parent="." unique_id=862346524]
+position = Vector2(4532.5, 798)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D187" type="Sprite2D" parent="." unique_id=1444777071]
+position = Vector2(4769, 793.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D188" type="Sprite2D" parent="." unique_id=1712715250]
+position = Vector2(5005, 794.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D189" type="Sprite2D" parent="." unique_id=1232779002]
+position = Vector2(5245, 789.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D190" type="Sprite2D" parent="." unique_id=1341767160]
+position = Vector2(5481, 790.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D191" type="Sprite2D" parent="." unique_id=1890943224]
+position = Vector2(4296.5, 797)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D192" type="Sprite2D" parent="." unique_id=2027980080]
+position = Vector2(4532.5, 798)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D193" type="Sprite2D" parent="." unique_id=1127588293]
+position = Vector2(4769, 793.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D194" type="Sprite2D" parent="." unique_id=243596473]
+position = Vector2(5005, 794.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D195" type="Sprite2D" parent="." unique_id=2139743918]
+position = Vector2(5245, 789.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D196" type="Sprite2D" parent="." unique_id=2084642281]
+position = Vector2(5481, 790.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D197" type="Sprite2D" parent="." unique_id=1816054354]
+position = Vector2(4309.5, 1223)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D198" type="Sprite2D" parent="." unique_id=312335133]
+position = Vector2(4545.5, 1224)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D199" type="Sprite2D" parent="." unique_id=1688237443]
+position = Vector2(4782, 1219.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D200" type="Sprite2D" parent="." unique_id=89901156]
+position = Vector2(5018, 1220.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D201" type="Sprite2D" parent="." unique_id=128089925]
+position = Vector2(5258, 1215.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D202" type="Sprite2D" parent="." unique_id=1546093233]
+position = Vector2(5494, 1216.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D203" type="Sprite2D" parent="." unique_id=208284764]
+position = Vector2(4309.5, 1223)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D204" type="Sprite2D" parent="." unique_id=242948888]
+position = Vector2(4545.5, 1224)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D205" type="Sprite2D" parent="." unique_id=288400985]
+position = Vector2(4782, 1219.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D206" type="Sprite2D" parent="." unique_id=1456993267]
+position = Vector2(5018, 1220.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D207" type="Sprite2D" parent="." unique_id=1984714786]
+position = Vector2(5258, 1215.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D208" type="Sprite2D" parent="." unique_id=37563555]
+position = Vector2(5494, 1216.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D209" type="Sprite2D" parent="." unique_id=1052552149]
+position = Vector2(4309.5, 1628)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D210" type="Sprite2D" parent="." unique_id=1552230939]
+position = Vector2(4545.5, 1629)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D211" type="Sprite2D" parent="." unique_id=166781494]
+position = Vector2(4782, 1624.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D212" type="Sprite2D" parent="." unique_id=1132204937]
+position = Vector2(5018, 1625.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D213" type="Sprite2D" parent="." unique_id=1762658393]
+position = Vector2(5258, 1620.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D214" type="Sprite2D" parent="." unique_id=330852397]
+position = Vector2(5494, 1621.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D215" type="Sprite2D" parent="." unique_id=733975340]
+position = Vector2(4309.5, 1628)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D216" type="Sprite2D" parent="." unique_id=1611057152]
+position = Vector2(4545.5, 1629)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D217" type="Sprite2D" parent="." unique_id=171337811]
+position = Vector2(4782, 1624.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D218" type="Sprite2D" parent="." unique_id=111168795]
+position = Vector2(5018, 1625.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D219" type="Sprite2D" parent="." unique_id=2099645631]
+position = Vector2(5258, 1620.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D220" type="Sprite2D" parent="." unique_id=1372398823]
+position = Vector2(5494, 1621.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D221" type="Sprite2D" parent="." unique_id=503020796]
+position = Vector2(39.5, 2072)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D222" type="Sprite2D" parent="." unique_id=1630630922]
+position = Vector2(275.5, 2073)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D223" type="Sprite2D" parent="." unique_id=2093598013]
+position = Vector2(275.5, 2073)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D224" type="Sprite2D" parent="." unique_id=1430359455]
+position = Vector2(512, 2068.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D225" type="Sprite2D" parent="." unique_id=1581809748]
+position = Vector2(748, 2069.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D226" type="Sprite2D" parent="." unique_id=724452799]
+position = Vector2(988, 2064.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D227" type="Sprite2D" parent="." unique_id=1616611005]
+position = Vector2(1224, 2065.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D228" type="Sprite2D" parent="." unique_id=1679637435]
+position = Vector2(56, 2477)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D229" type="Sprite2D" parent="." unique_id=1883760412]
+position = Vector2(292, 2478)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D230" type="Sprite2D" parent="." unique_id=903969418]
+position = Vector2(528.5, 2473.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D231" type="Sprite2D" parent="." unique_id=1172636324]
+position = Vector2(764.5, 2474.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D232" type="Sprite2D" parent="." unique_id=1935700621]
+position = Vector2(1004.5, 2469.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D233" type="Sprite2D" parent="." unique_id=238474282]
+position = Vector2(1240.5, 2470.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D234" type="Sprite2D" parent="." unique_id=1339116521]
+position = Vector2(56, 2477)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D235" type="Sprite2D" parent="." unique_id=1119096481]
+position = Vector2(292, 2478)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D236" type="Sprite2D" parent="." unique_id=246770257]
+position = Vector2(528.5, 2473.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D237" type="Sprite2D" parent="." unique_id=1092702284]
+position = Vector2(764.5, 2474.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D238" type="Sprite2D" parent="." unique_id=1564059661]
+position = Vector2(1004.5, 2469.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D239" type="Sprite2D" parent="." unique_id=1016623599]
+position = Vector2(1240.5, 2470.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D240" type="Sprite2D" parent="." unique_id=770596942]
+position = Vector2(60, 2899)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D241" type="Sprite2D" parent="." unique_id=682876142]
+position = Vector2(296, 2900)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D242" type="Sprite2D" parent="." unique_id=1211757226]
+position = Vector2(532.5, 2895.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D243" type="Sprite2D" parent="." unique_id=288139063]
+position = Vector2(768.5, 2896.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D244" type="Sprite2D" parent="." unique_id=178441395]
+position = Vector2(1008.5, 2891.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D245" type="Sprite2D" parent="." unique_id=1052870052]
+position = Vector2(1244.5, 2892.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D246" type="Sprite2D" parent="." unique_id=936685309]
+position = Vector2(60, 2899)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D247" type="Sprite2D" parent="." unique_id=1381577520]
+position = Vector2(296, 2900)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D248" type="Sprite2D" parent="." unique_id=718564542]
+position = Vector2(532.5, 2895.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D249" type="Sprite2D" parent="." unique_id=1505268914]
+position = Vector2(768.5, 2896.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D250" type="Sprite2D" parent="." unique_id=537683881]
+position = Vector2(1008.5, 2891.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D251" type="Sprite2D" parent="." unique_id=1534279891]
+position = Vector2(1244.5, 2892.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D252" type="Sprite2D" parent="." unique_id=1897604128]
+position = Vector2(73, 3325)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D253" type="Sprite2D" parent="." unique_id=516478426]
+position = Vector2(309, 3326)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D254" type="Sprite2D" parent="." unique_id=802040833]
+position = Vector2(545.5, 3321.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D255" type="Sprite2D" parent="." unique_id=1890805434]
+position = Vector2(781.5, 3322.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D256" type="Sprite2D" parent="." unique_id=766425346]
+position = Vector2(1021.5, 3317.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D257" type="Sprite2D" parent="." unique_id=2135461347]
+position = Vector2(1257.5, 3318.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D258" type="Sprite2D" parent="." unique_id=24838939]
+position = Vector2(73, 3325)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D259" type="Sprite2D" parent="." unique_id=976389131]
+position = Vector2(309, 3326)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D260" type="Sprite2D" parent="." unique_id=395592687]
+position = Vector2(545.5, 3321.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D261" type="Sprite2D" parent="." unique_id=800558176]
+position = Vector2(781.5, 3322.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D262" type="Sprite2D" parent="." unique_id=472548499]
+position = Vector2(1021.5, 3317.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D263" type="Sprite2D" parent="." unique_id=1614066752]
+position = Vector2(1257.5, 3318.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D264" type="Sprite2D" parent="." unique_id=1599000367]
+position = Vector2(73, 3730)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D265" type="Sprite2D" parent="." unique_id=699622366]
+position = Vector2(309, 3731)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D266" type="Sprite2D" parent="." unique_id=1246906799]
+position = Vector2(545.5, 3726.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D267" type="Sprite2D" parent="." unique_id=2100092627]
+position = Vector2(781.5, 3727.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D268" type="Sprite2D" parent="." unique_id=424123864]
+position = Vector2(1021.5, 3722.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D269" type="Sprite2D" parent="." unique_id=909337614]
+position = Vector2(1257.5, 3723.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D270" type="Sprite2D" parent="." unique_id=1636085279]
+position = Vector2(73, 3730)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D271" type="Sprite2D" parent="." unique_id=1449378073]
+position = Vector2(309, 3731)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D272" type="Sprite2D" parent="." unique_id=1566364270]
+position = Vector2(545.5, 3726.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D273" type="Sprite2D" parent="." unique_id=1909175801]
+position = Vector2(781.5, 3727.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D274" type="Sprite2D" parent="." unique_id=568400944]
+position = Vector2(1021.5, 3722.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D275" type="Sprite2D" parent="." unique_id=1859031817]
+position = Vector2(1257.5, 3723.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D276" type="Sprite2D" parent="." unique_id=933718464]
+position = Vector2(1460, 2062)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D277" type="Sprite2D" parent="." unique_id=908838812]
+position = Vector2(1696, 2063)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D278" type="Sprite2D" parent="." unique_id=128204739]
+position = Vector2(1696, 2063)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D279" type="Sprite2D" parent="." unique_id=303185394]
+position = Vector2(1932.5, 2058.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D280" type="Sprite2D" parent="." unique_id=1856257378]
+position = Vector2(2168.5, 2059.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D281" type="Sprite2D" parent="." unique_id=1579121345]
+position = Vector2(2408.5, 2054.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D282" type="Sprite2D" parent="." unique_id=1249282656]
+position = Vector2(2644.5, 2055.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D283" type="Sprite2D" parent="." unique_id=1368504760]
+position = Vector2(1476.5, 2467)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D284" type="Sprite2D" parent="." unique_id=1532943043]
+position = Vector2(1712.5, 2468)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D285" type="Sprite2D" parent="." unique_id=2093384775]
+position = Vector2(1949, 2463.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D286" type="Sprite2D" parent="." unique_id=660380767]
+position = Vector2(2185, 2464.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D287" type="Sprite2D" parent="." unique_id=619613489]
+position = Vector2(2425, 2459.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D288" type="Sprite2D" parent="." unique_id=94775649]
+position = Vector2(2661, 2460.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D289" type="Sprite2D" parent="." unique_id=1843666064]
+position = Vector2(1476.5, 2467)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D290" type="Sprite2D" parent="." unique_id=1361414478]
+position = Vector2(1712.5, 2468)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D291" type="Sprite2D" parent="." unique_id=1115774943]
+position = Vector2(1949, 2463.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D292" type="Sprite2D" parent="." unique_id=382649432]
+position = Vector2(2185, 2464.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D293" type="Sprite2D" parent="." unique_id=578869883]
+position = Vector2(2425, 2459.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D294" type="Sprite2D" parent="." unique_id=1947312727]
+position = Vector2(2661, 2460.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D295" type="Sprite2D" parent="." unique_id=1354416844]
+position = Vector2(1480.5, 2889)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D296" type="Sprite2D" parent="." unique_id=862786911]
+position = Vector2(1716.5, 2890)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D297" type="Sprite2D" parent="." unique_id=1323516544]
+position = Vector2(1953, 2885.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D298" type="Sprite2D" parent="." unique_id=2085438207]
+position = Vector2(2189, 2886.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D299" type="Sprite2D" parent="." unique_id=1494875303]
+position = Vector2(2429, 2881.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D300" type="Sprite2D" parent="." unique_id=620006731]
+position = Vector2(2665, 2882.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D301" type="Sprite2D" parent="." unique_id=44343271]
+position = Vector2(1480.5, 2889)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D302" type="Sprite2D" parent="." unique_id=783601117]
+position = Vector2(1716.5, 2890)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D303" type="Sprite2D" parent="." unique_id=2006925494]
+position = Vector2(1953, 2885.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D304" type="Sprite2D" parent="." unique_id=1424131852]
+position = Vector2(2189, 2886.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D305" type="Sprite2D" parent="." unique_id=309266529]
+position = Vector2(2429, 2881.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D306" type="Sprite2D" parent="." unique_id=164557656]
+position = Vector2(2665, 2882.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D307" type="Sprite2D" parent="." unique_id=662766142]
+position = Vector2(1493.5, 3315)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D308" type="Sprite2D" parent="." unique_id=566100292]
+position = Vector2(1729.5, 3316)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D309" type="Sprite2D" parent="." unique_id=1320659436]
+position = Vector2(1966, 3311.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D310" type="Sprite2D" parent="." unique_id=677396366]
+position = Vector2(2202, 3312.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D311" type="Sprite2D" parent="." unique_id=1055654251]
+position = Vector2(2442, 3307.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D312" type="Sprite2D" parent="." unique_id=1200554931]
+position = Vector2(2678, 3308.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D313" type="Sprite2D" parent="." unique_id=1094102084]
+position = Vector2(1493.5, 3315)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D314" type="Sprite2D" parent="." unique_id=2132978685]
+position = Vector2(1729.5, 3316)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D315" type="Sprite2D" parent="." unique_id=73709957]
+position = Vector2(1966, 3311.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D316" type="Sprite2D" parent="." unique_id=1131356089]
+position = Vector2(2202, 3312.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D317" type="Sprite2D" parent="." unique_id=1014223209]
+position = Vector2(2442, 3307.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D318" type="Sprite2D" parent="." unique_id=1343610011]
+position = Vector2(2678, 3308.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D319" type="Sprite2D" parent="." unique_id=1846921103]
+position = Vector2(1493.5, 3720)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D320" type="Sprite2D" parent="." unique_id=1113857837]
+position = Vector2(1729.5, 3721)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D321" type="Sprite2D" parent="." unique_id=1743522930]
+position = Vector2(1966, 3716.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D322" type="Sprite2D" parent="." unique_id=1515434615]
+position = Vector2(2202, 3717.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D323" type="Sprite2D" parent="." unique_id=211137273]
+position = Vector2(2442, 3712.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D324" type="Sprite2D" parent="." unique_id=1042839073]
+position = Vector2(2678, 3713.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D325" type="Sprite2D" parent="." unique_id=532412748]
+position = Vector2(1493.5, 3720)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D326" type="Sprite2D" parent="." unique_id=1468314672]
+position = Vector2(1729.5, 3721)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D327" type="Sprite2D" parent="." unique_id=1127817428]
+position = Vector2(1966, 3716.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D328" type="Sprite2D" parent="." unique_id=479828726]
+position = Vector2(2202, 3717.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D329" type="Sprite2D" parent="." unique_id=388159407]
+position = Vector2(2442, 3712.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D330" type="Sprite2D" parent="." unique_id=1089374580]
+position = Vector2(2678, 3713.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D331" type="Sprite2D" parent="." unique_id=66126516]
+position = Vector2(2897.5, 2039)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D332" type="Sprite2D" parent="." unique_id=2016922759]
+position = Vector2(3133.5, 2040)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D333" type="Sprite2D" parent="." unique_id=2097176855]
+position = Vector2(3133.5, 2040)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D334" type="Sprite2D" parent="." unique_id=409122986]
+position = Vector2(3370, 2035.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D335" type="Sprite2D" parent="." unique_id=663860636]
+position = Vector2(3606, 2036.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D336" type="Sprite2D" parent="." unique_id=1804462920]
+position = Vector2(3846, 2031.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D337" type="Sprite2D" parent="." unique_id=1992347351]
+position = Vector2(4082, 2032.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D338" type="Sprite2D" parent="." unique_id=1856417709]
+position = Vector2(2914, 2444)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D339" type="Sprite2D" parent="." unique_id=1342611957]
+position = Vector2(3150, 2445)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D340" type="Sprite2D" parent="." unique_id=1555748530]
+position = Vector2(3386.5, 2440.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D341" type="Sprite2D" parent="." unique_id=661396554]
+position = Vector2(3622.5, 2441.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D342" type="Sprite2D" parent="." unique_id=692558914]
+position = Vector2(3862.5, 2436.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D343" type="Sprite2D" parent="." unique_id=602954377]
+position = Vector2(4098.5, 2437.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D344" type="Sprite2D" parent="." unique_id=368206368]
+position = Vector2(2914, 2444)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D345" type="Sprite2D" parent="." unique_id=970781648]
+position = Vector2(3150, 2445)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D346" type="Sprite2D" parent="." unique_id=1134491408]
+position = Vector2(3386.5, 2440.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D347" type="Sprite2D" parent="." unique_id=2014760519]
+position = Vector2(3622.5, 2441.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D348" type="Sprite2D" parent="." unique_id=616152263]
+position = Vector2(3862.5, 2436.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D349" type="Sprite2D" parent="." unique_id=24416047]
+position = Vector2(4098.5, 2437.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D350" type="Sprite2D" parent="." unique_id=1847264052]
+position = Vector2(2918, 2866)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D351" type="Sprite2D" parent="." unique_id=1606403369]
+position = Vector2(3154, 2867)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D352" type="Sprite2D" parent="." unique_id=882886319]
+position = Vector2(3390.5, 2862.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D353" type="Sprite2D" parent="." unique_id=1755601374]
+position = Vector2(3626.5, 2863.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D354" type="Sprite2D" parent="." unique_id=2009823084]
+position = Vector2(3866.5, 2858.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D355" type="Sprite2D" parent="." unique_id=343652981]
+position = Vector2(4102.5, 2859.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D356" type="Sprite2D" parent="." unique_id=1325291272]
+position = Vector2(2918, 2866)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D357" type="Sprite2D" parent="." unique_id=555900779]
+position = Vector2(3154, 2867)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D358" type="Sprite2D" parent="." unique_id=1379508030]
+position = Vector2(3390.5, 2862.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D359" type="Sprite2D" parent="." unique_id=1443544941]
+position = Vector2(3626.5, 2863.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D360" type="Sprite2D" parent="." unique_id=399648156]
+position = Vector2(3866.5, 2858.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D361" type="Sprite2D" parent="." unique_id=45546234]
+position = Vector2(4102.5, 2859.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D362" type="Sprite2D" parent="." unique_id=330593952]
+position = Vector2(2931, 3292)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D363" type="Sprite2D" parent="." unique_id=624413500]
+position = Vector2(3167, 3293)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D364" type="Sprite2D" parent="." unique_id=245875268]
+position = Vector2(3403.5, 3288.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D365" type="Sprite2D" parent="." unique_id=90602157]
+position = Vector2(3639.5, 3289.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D366" type="Sprite2D" parent="." unique_id=1988312697]
+position = Vector2(3879.5, 3284.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D367" type="Sprite2D" parent="." unique_id=315982581]
+position = Vector2(4115.5, 3285.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D368" type="Sprite2D" parent="." unique_id=1298835949]
+position = Vector2(2931, 3292)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D369" type="Sprite2D" parent="." unique_id=982766718]
+position = Vector2(3167, 3293)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D370" type="Sprite2D" parent="." unique_id=303386117]
+position = Vector2(3403.5, 3288.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D371" type="Sprite2D" parent="." unique_id=97711420]
+position = Vector2(3639.5, 3289.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D372" type="Sprite2D" parent="." unique_id=837758432]
+position = Vector2(3879.5, 3284.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D373" type="Sprite2D" parent="." unique_id=659603940]
+position = Vector2(4115.5, 3285.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D374" type="Sprite2D" parent="." unique_id=595064002]
+position = Vector2(2931, 3697)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D375" type="Sprite2D" parent="." unique_id=1306162127]
+position = Vector2(3167, 3698)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D376" type="Sprite2D" parent="." unique_id=246327102]
+position = Vector2(3403.5, 3693.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D377" type="Sprite2D" parent="." unique_id=1156773950]
+position = Vector2(3639.5, 3694.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D378" type="Sprite2D" parent="." unique_id=2056153676]
+position = Vector2(3879.5, 3689.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D379" type="Sprite2D" parent="." unique_id=74625960]
+position = Vector2(4115.5, 3690.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D380" type="Sprite2D" parent="." unique_id=1883659595]
+position = Vector2(2931, 3697)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D381" type="Sprite2D" parent="." unique_id=331715316]
+position = Vector2(3167, 3698)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D382" type="Sprite2D" parent="." unique_id=1955368496]
+position = Vector2(3403.5, 3693.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D383" type="Sprite2D" parent="." unique_id=1901530308]
+position = Vector2(3639.5, 3694.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D384" type="Sprite2D" parent="." unique_id=1383671105]
+position = Vector2(3879.5, 3689.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D385" type="Sprite2D" parent="." unique_id=1806580969]
+position = Vector2(4115.5, 3690.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D386" type="Sprite2D" parent="." unique_id=1292507131]
+position = Vector2(4318, 2029)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D387" type="Sprite2D" parent="." unique_id=541329541]
+position = Vector2(4554, 2030)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D388" type="Sprite2D" parent="." unique_id=181775842]
+position = Vector2(4554, 2030)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D389" type="Sprite2D" parent="." unique_id=680340289]
+position = Vector2(4790.5, 2025.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D390" type="Sprite2D" parent="." unique_id=1815633010]
+position = Vector2(5026.5, 2026.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D391" type="Sprite2D" parent="." unique_id=1852392921]
+position = Vector2(5266.5, 2021.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D392" type="Sprite2D" parent="." unique_id=337631342]
+position = Vector2(5502.5, 2022.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D393" type="Sprite2D" parent="." unique_id=1159319269]
+position = Vector2(4334.5, 2434)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D394" type="Sprite2D" parent="." unique_id=1878619329]
+position = Vector2(4570.5, 2435)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D395" type="Sprite2D" parent="." unique_id=1202774255]
+position = Vector2(4807, 2430.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D396" type="Sprite2D" parent="." unique_id=552774023]
+position = Vector2(5043, 2431.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D397" type="Sprite2D" parent="." unique_id=1780759326]
+position = Vector2(5283, 2426.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D398" type="Sprite2D" parent="." unique_id=1119707410]
+position = Vector2(5519, 2427.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D399" type="Sprite2D" parent="." unique_id=723078439]
+position = Vector2(4334.5, 2434)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D400" type="Sprite2D" parent="." unique_id=1548728865]
+position = Vector2(4570.5, 2435)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D401" type="Sprite2D" parent="." unique_id=1889140782]
+position = Vector2(4807, 2430.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D402" type="Sprite2D" parent="." unique_id=346532862]
+position = Vector2(5043, 2431.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D403" type="Sprite2D" parent="." unique_id=817906332]
+position = Vector2(5283, 2426.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D404" type="Sprite2D" parent="." unique_id=918274099]
+position = Vector2(5519, 2427.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D405" type="Sprite2D" parent="." unique_id=1195505514]
+position = Vector2(4338.5, 2856)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D406" type="Sprite2D" parent="." unique_id=1632748036]
+position = Vector2(4574.5, 2857)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D407" type="Sprite2D" parent="." unique_id=96995876]
+position = Vector2(4811, 2852.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D408" type="Sprite2D" parent="." unique_id=38089704]
+position = Vector2(5047, 2853.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D409" type="Sprite2D" parent="." unique_id=212268871]
+position = Vector2(5287, 2848.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D410" type="Sprite2D" parent="." unique_id=551734820]
+position = Vector2(5523, 2849.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D411" type="Sprite2D" parent="." unique_id=1788881828]
+position = Vector2(4338.5, 2856)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D412" type="Sprite2D" parent="." unique_id=66691407]
+position = Vector2(4574.5, 2857)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D413" type="Sprite2D" parent="." unique_id=102833952]
+position = Vector2(4811, 2852.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D414" type="Sprite2D" parent="." unique_id=449294453]
+position = Vector2(5047, 2853.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D415" type="Sprite2D" parent="." unique_id=23007167]
+position = Vector2(5287, 2848.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D416" type="Sprite2D" parent="." unique_id=1515789773]
+position = Vector2(5523, 2849.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D417" type="Sprite2D" parent="." unique_id=140231443]
+position = Vector2(4351.5, 3282)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D418" type="Sprite2D" parent="." unique_id=1201509939]
+position = Vector2(4587.5, 3283)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D419" type="Sprite2D" parent="." unique_id=1336481901]
+position = Vector2(4824, 3278.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D420" type="Sprite2D" parent="." unique_id=1898573328]
+position = Vector2(5060, 3279.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D421" type="Sprite2D" parent="." unique_id=1664538653]
+position = Vector2(5300, 3274.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D422" type="Sprite2D" parent="." unique_id=925193278]
+position = Vector2(5536, 3275.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D423" type="Sprite2D" parent="." unique_id=1996213483]
+position = Vector2(4351.5, 3282)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D424" type="Sprite2D" parent="." unique_id=306685285]
+position = Vector2(4587.5, 3283)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D425" type="Sprite2D" parent="." unique_id=494347861]
+position = Vector2(4824, 3278.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D426" type="Sprite2D" parent="." unique_id=1555294652]
+position = Vector2(5060, 3279.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D427" type="Sprite2D" parent="." unique_id=1998826579]
+position = Vector2(5300, 3274.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D428" type="Sprite2D" parent="." unique_id=1788200053]
+position = Vector2(5536, 3275.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D429" type="Sprite2D" parent="." unique_id=1977715847]
+position = Vector2(4351.5, 3687)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D430" type="Sprite2D" parent="." unique_id=1088574196]
+position = Vector2(4587.5, 3688)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D431" type="Sprite2D" parent="." unique_id=956979517]
+position = Vector2(4824, 3683.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D432" type="Sprite2D" parent="." unique_id=81293884]
+position = Vector2(5060, 3684.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D433" type="Sprite2D" parent="." unique_id=1744941754]
+position = Vector2(5300, 3679.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D434" type="Sprite2D" parent="." unique_id=1140112044]
+position = Vector2(5536, 3680.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D435" type="Sprite2D" parent="." unique_id=1537876929]
+position = Vector2(4351.5, 3687)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D436" type="Sprite2D" parent="." unique_id=1011430890]
+position = Vector2(4587.5, 3688)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D437" type="Sprite2D" parent="." unique_id=1673408517]
+position = Vector2(4824, 3683.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D438" type="Sprite2D" parent="." unique_id=1201688673]
+position = Vector2(5060, 3684.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D439" type="Sprite2D" parent="." unique_id=1183949436]
+position = Vector2(5300, 3679.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D440" type="Sprite2D" parent="." unique_id=1282006586]
+position = Vector2(5536, 3680.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D441" type="Sprite2D" parent="." unique_id=1163504156]
+position = Vector2(5708.5, -62)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D442" type="Sprite2D" parent="." unique_id=1204806611]
+position = Vector2(5944.5, -61)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D443" type="Sprite2D" parent="." unique_id=1427291932]
+position = Vector2(5944.5, -61)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D444" type="Sprite2D" parent="." unique_id=1355865634]
+position = Vector2(6181, -65.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D445" type="Sprite2D" parent="." unique_id=920250750]
+position = Vector2(6417, -64.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D446" type="Sprite2D" parent="." unique_id=1090495778]
+position = Vector2(6657, -69.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D447" type="Sprite2D" parent="." unique_id=2075129429]
+position = Vector2(6893, -68.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D448" type="Sprite2D" parent="." unique_id=505770564]
+position = Vector2(5725, 343)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D449" type="Sprite2D" parent="." unique_id=443344225]
+position = Vector2(5961, 344)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D450" type="Sprite2D" parent="." unique_id=582533135]
+position = Vector2(6197.5, 339.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D451" type="Sprite2D" parent="." unique_id=1884805634]
+position = Vector2(6433.5, 340.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D452" type="Sprite2D" parent="." unique_id=1035648284]
+position = Vector2(6673.5, 335.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D453" type="Sprite2D" parent="." unique_id=1982568285]
+position = Vector2(6909.5, 336.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D454" type="Sprite2D" parent="." unique_id=1844726759]
+position = Vector2(5725, 343)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D455" type="Sprite2D" parent="." unique_id=435005089]
+position = Vector2(5961, 344)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D456" type="Sprite2D" parent="." unique_id=186068055]
+position = Vector2(6197.5, 339.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D457" type="Sprite2D" parent="." unique_id=179137741]
+position = Vector2(6433.5, 340.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D458" type="Sprite2D" parent="." unique_id=70526828]
+position = Vector2(6673.5, 335.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D459" type="Sprite2D" parent="." unique_id=345677446]
+position = Vector2(6909.5, 336.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D460" type="Sprite2D" parent="." unique_id=1116135380]
+position = Vector2(5729, 765)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D461" type="Sprite2D" parent="." unique_id=373964383]
+position = Vector2(5965, 766)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D462" type="Sprite2D" parent="." unique_id=993053297]
+position = Vector2(6201.5, 761.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D463" type="Sprite2D" parent="." unique_id=1856969081]
+position = Vector2(6437.5, 762.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D464" type="Sprite2D" parent="." unique_id=703832025]
+position = Vector2(6677.5, 757.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D465" type="Sprite2D" parent="." unique_id=1616454718]
+position = Vector2(6913.5, 758.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D466" type="Sprite2D" parent="." unique_id=717920811]
+position = Vector2(5729, 765)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D467" type="Sprite2D" parent="." unique_id=132681194]
+position = Vector2(5965, 766)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D468" type="Sprite2D" parent="." unique_id=502481149]
+position = Vector2(6201.5, 761.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D469" type="Sprite2D" parent="." unique_id=1692410992]
+position = Vector2(6437.5, 762.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D470" type="Sprite2D" parent="." unique_id=1832321704]
+position = Vector2(6677.5, 757.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D471" type="Sprite2D" parent="." unique_id=873588785]
+position = Vector2(6913.5, 758.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D472" type="Sprite2D" parent="." unique_id=1077034396]
+position = Vector2(5742, 1191)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D473" type="Sprite2D" parent="." unique_id=2001389490]
+position = Vector2(5978, 1192)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D474" type="Sprite2D" parent="." unique_id=293216834]
+position = Vector2(6214.5, 1187.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D475" type="Sprite2D" parent="." unique_id=268182711]
+position = Vector2(6450.5, 1188.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D476" type="Sprite2D" parent="." unique_id=337696007]
+position = Vector2(6690.5, 1183.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D477" type="Sprite2D" parent="." unique_id=2082471624]
+position = Vector2(6926.5, 1184.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D478" type="Sprite2D" parent="." unique_id=850291092]
+position = Vector2(5742, 1191)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D479" type="Sprite2D" parent="." unique_id=1557807786]
+position = Vector2(5978, 1192)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D480" type="Sprite2D" parent="." unique_id=2033037206]
+position = Vector2(6214.5, 1187.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D481" type="Sprite2D" parent="." unique_id=991273149]
+position = Vector2(6450.5, 1188.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D482" type="Sprite2D" parent="." unique_id=691492815]
+position = Vector2(6690.5, 1183.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D483" type="Sprite2D" parent="." unique_id=1297043801]
+position = Vector2(6926.5, 1184.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D484" type="Sprite2D" parent="." unique_id=910553142]
+position = Vector2(5742, 1596)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D485" type="Sprite2D" parent="." unique_id=410187411]
+position = Vector2(5978, 1597)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D486" type="Sprite2D" parent="." unique_id=524679668]
+position = Vector2(6214.5, 1592.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D487" type="Sprite2D" parent="." unique_id=1360976943]
+position = Vector2(6450.5, 1593.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D488" type="Sprite2D" parent="." unique_id=410791312]
+position = Vector2(6690.5, 1588.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D489" type="Sprite2D" parent="." unique_id=645315778]
+position = Vector2(6926.5, 1589.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D490" type="Sprite2D" parent="." unique_id=646935342]
+position = Vector2(5742, 1596)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D491" type="Sprite2D" parent="." unique_id=2077563314]
+position = Vector2(5978, 1597)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D492" type="Sprite2D" parent="." unique_id=508935035]
+position = Vector2(6214.5, 1592.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D493" type="Sprite2D" parent="." unique_id=267301174]
+position = Vector2(6450.5, 1593.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D494" type="Sprite2D" parent="." unique_id=844081076]
+position = Vector2(6690.5, 1588.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D495" type="Sprite2D" parent="." unique_id=845406096]
+position = Vector2(6926.5, 1589.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D496" type="Sprite2D" parent="." unique_id=342176368]
+position = Vector2(7129, -72)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D497" type="Sprite2D" parent="." unique_id=1200353743]
+position = Vector2(7365, -71)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D498" type="Sprite2D" parent="." unique_id=532291816]
+position = Vector2(7365, -71)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D499" type="Sprite2D" parent="." unique_id=698207526]
+position = Vector2(7601.5, -75.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D500" type="Sprite2D" parent="." unique_id=633749268]
+position = Vector2(7837.5, -74.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D501" type="Sprite2D" parent="." unique_id=767549276]
+position = Vector2(8077.5, -79.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D502" type="Sprite2D" parent="." unique_id=1816301447]
+position = Vector2(8313.5, -78.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D503" type="Sprite2D" parent="." unique_id=30408190]
+position = Vector2(7145.5, 333)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D504" type="Sprite2D" parent="." unique_id=1641217100]
+position = Vector2(7381.5, 334)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D505" type="Sprite2D" parent="." unique_id=90174637]
+position = Vector2(7618, 329.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D506" type="Sprite2D" parent="." unique_id=1109616327]
+position = Vector2(7854, 330.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D507" type="Sprite2D" parent="." unique_id=1246329867]
+position = Vector2(8094, 325.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D508" type="Sprite2D" parent="." unique_id=889633414]
+position = Vector2(8330, 326.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D509" type="Sprite2D" parent="." unique_id=469585668]
+position = Vector2(7145.5, 333)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D510" type="Sprite2D" parent="." unique_id=333081755]
+position = Vector2(7381.5, 334)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D511" type="Sprite2D" parent="." unique_id=393042453]
+position = Vector2(7618, 329.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D512" type="Sprite2D" parent="." unique_id=1129926190]
+position = Vector2(7854, 330.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D513" type="Sprite2D" parent="." unique_id=1475305746]
+position = Vector2(8094, 325.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D514" type="Sprite2D" parent="." unique_id=1000141771]
+position = Vector2(8330, 326.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D515" type="Sprite2D" parent="." unique_id=1040183737]
+position = Vector2(7149.5, 755)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D516" type="Sprite2D" parent="." unique_id=1991451300]
+position = Vector2(7385.5, 756)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D517" type="Sprite2D" parent="." unique_id=1045366463]
+position = Vector2(7622, 751.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D518" type="Sprite2D" parent="." unique_id=341855168]
+position = Vector2(7858, 752.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D519" type="Sprite2D" parent="." unique_id=1612965928]
+position = Vector2(8098, 747.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D520" type="Sprite2D" parent="." unique_id=818779545]
+position = Vector2(8334, 748.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D521" type="Sprite2D" parent="." unique_id=1713610563]
+position = Vector2(7149.5, 755)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D522" type="Sprite2D" parent="." unique_id=1812440140]
+position = Vector2(7385.5, 756)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D523" type="Sprite2D" parent="." unique_id=1280180714]
+position = Vector2(7622, 751.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D524" type="Sprite2D" parent="." unique_id=521344744]
+position = Vector2(7858, 752.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D525" type="Sprite2D" parent="." unique_id=34966343]
+position = Vector2(8098, 747.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D526" type="Sprite2D" parent="." unique_id=1104298702]
+position = Vector2(8334, 748.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D527" type="Sprite2D" parent="." unique_id=399633420]
+position = Vector2(7162.5, 1181)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D528" type="Sprite2D" parent="." unique_id=1538253136]
+position = Vector2(7398.5, 1182)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D529" type="Sprite2D" parent="." unique_id=1460037333]
+position = Vector2(7635, 1177.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D530" type="Sprite2D" parent="." unique_id=702909539]
+position = Vector2(7871, 1178.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D531" type="Sprite2D" parent="." unique_id=32228062]
+position = Vector2(8111, 1173.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D532" type="Sprite2D" parent="." unique_id=13258763]
+position = Vector2(8347, 1174.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D533" type="Sprite2D" parent="." unique_id=1124404743]
+position = Vector2(7162.5, 1181)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D534" type="Sprite2D" parent="." unique_id=307627690]
+position = Vector2(7398.5, 1182)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D535" type="Sprite2D" parent="." unique_id=1324568077]
+position = Vector2(7635, 1177.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D536" type="Sprite2D" parent="." unique_id=509085003]
+position = Vector2(7871, 1178.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D537" type="Sprite2D" parent="." unique_id=800498831]
+position = Vector2(8111, 1173.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D538" type="Sprite2D" parent="." unique_id=426520269]
+position = Vector2(8347, 1174.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D539" type="Sprite2D" parent="." unique_id=1777483012]
+position = Vector2(7162.5, 1586)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D540" type="Sprite2D" parent="." unique_id=2089870235]
+position = Vector2(7398.5, 1587)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D541" type="Sprite2D" parent="." unique_id=222484726]
+position = Vector2(7635, 1582.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D542" type="Sprite2D" parent="." unique_id=1657323451]
+position = Vector2(7871, 1583.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D543" type="Sprite2D" parent="." unique_id=89849150]
+position = Vector2(8111, 1578.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D544" type="Sprite2D" parent="." unique_id=1273261360]
+position = Vector2(8347, 1579.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D545" type="Sprite2D" parent="." unique_id=1680678592]
+position = Vector2(7162.5, 1586)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D546" type="Sprite2D" parent="." unique_id=1197652633]
+position = Vector2(7398.5, 1587)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D547" type="Sprite2D" parent="." unique_id=1569365532]
+position = Vector2(7635, 1582.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D548" type="Sprite2D" parent="." unique_id=1669800582]
+position = Vector2(7871, 1583.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D549" type="Sprite2D" parent="." unique_id=1443622939]
+position = Vector2(8111, 1578.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D550" type="Sprite2D" parent="." unique_id=1044558457]
+position = Vector2(8347, 1579.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D551" type="Sprite2D" parent="." unique_id=1485194452]
+position = Vector2(8564, -82)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D552" type="Sprite2D" parent="." unique_id=1977127078]
+position = Vector2(8800, -81)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D553" type="Sprite2D" parent="." unique_id=407172747]
+position = Vector2(8800, -81)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D554" type="Sprite2D" parent="." unique_id=231704059]
+position = Vector2(9036.5, -85.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D555" type="Sprite2D" parent="." unique_id=875330846]
+position = Vector2(9272.5, -84.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D556" type="Sprite2D" parent="." unique_id=419450219]
+position = Vector2(9512.5, -89.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D557" type="Sprite2D" parent="." unique_id=1814325891]
+position = Vector2(9748.5, -88.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D558" type="Sprite2D" parent="." unique_id=837247880]
+position = Vector2(8580.5, 323)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D559" type="Sprite2D" parent="." unique_id=2048867515]
+position = Vector2(8816.5, 324)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D560" type="Sprite2D" parent="." unique_id=1426593122]
+position = Vector2(9053, 319.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D561" type="Sprite2D" parent="." unique_id=452225280]
+position = Vector2(9289, 320.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D562" type="Sprite2D" parent="." unique_id=2073596433]
+position = Vector2(9529, 315.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D563" type="Sprite2D" parent="." unique_id=373288353]
+position = Vector2(9765, 316.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D564" type="Sprite2D" parent="." unique_id=1381310406]
+position = Vector2(8580.5, 323)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D565" type="Sprite2D" parent="." unique_id=210792967]
+position = Vector2(8816.5, 324)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D566" type="Sprite2D" parent="." unique_id=434609291]
+position = Vector2(9053, 319.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D567" type="Sprite2D" parent="." unique_id=657127846]
+position = Vector2(9289, 320.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D568" type="Sprite2D" parent="." unique_id=2001554072]
+position = Vector2(9529, 315.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D569" type="Sprite2D" parent="." unique_id=1382528139]
+position = Vector2(9765, 316.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D570" type="Sprite2D" parent="." unique_id=265048907]
+position = Vector2(8584.5, 745)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D571" type="Sprite2D" parent="." unique_id=2568843]
+position = Vector2(8820.5, 746)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D572" type="Sprite2D" parent="." unique_id=315019692]
+position = Vector2(9057, 741.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D573" type="Sprite2D" parent="." unique_id=2129653146]
+position = Vector2(9293, 742.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D574" type="Sprite2D" parent="." unique_id=798840848]
+position = Vector2(9533, 737.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D575" type="Sprite2D" parent="." unique_id=1136963107]
+position = Vector2(9769, 738.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D576" type="Sprite2D" parent="." unique_id=2113354462]
+position = Vector2(8584.5, 745)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D577" type="Sprite2D" parent="." unique_id=1689384854]
+position = Vector2(8820.5, 746)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D578" type="Sprite2D" parent="." unique_id=1483903762]
+position = Vector2(9057, 741.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D579" type="Sprite2D" parent="." unique_id=2078109022]
+position = Vector2(9293, 742.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D580" type="Sprite2D" parent="." unique_id=594833093]
+position = Vector2(9533, 737.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D581" type="Sprite2D" parent="." unique_id=1622107273]
+position = Vector2(9769, 738.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D582" type="Sprite2D" parent="." unique_id=918043913]
+position = Vector2(8597.5, 1171)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D583" type="Sprite2D" parent="." unique_id=1212806572]
+position = Vector2(8833.5, 1172)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D584" type="Sprite2D" parent="." unique_id=564648960]
+position = Vector2(9070, 1167.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D585" type="Sprite2D" parent="." unique_id=614296411]
+position = Vector2(9306, 1168.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D586" type="Sprite2D" parent="." unique_id=572959529]
+position = Vector2(9546, 1163.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D587" type="Sprite2D" parent="." unique_id=1182358141]
+position = Vector2(9782, 1164.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D588" type="Sprite2D" parent="." unique_id=1422038042]
+position = Vector2(8597.5, 1171)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D589" type="Sprite2D" parent="." unique_id=1708687157]
+position = Vector2(8833.5, 1172)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D590" type="Sprite2D" parent="." unique_id=336149769]
+position = Vector2(9070, 1167.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D591" type="Sprite2D" parent="." unique_id=120431970]
+position = Vector2(9306, 1168.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D592" type="Sprite2D" parent="." unique_id=878477608]
+position = Vector2(9546, 1163.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D593" type="Sprite2D" parent="." unique_id=1554488728]
+position = Vector2(9782, 1164.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D594" type="Sprite2D" parent="." unique_id=1411265861]
+position = Vector2(8597.5, 1576)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D595" type="Sprite2D" parent="." unique_id=2123469542]
+position = Vector2(8833.5, 1577)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D596" type="Sprite2D" parent="." unique_id=80523018]
+position = Vector2(9070, 1572.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D597" type="Sprite2D" parent="." unique_id=240802799]
+position = Vector2(9306, 1573.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D598" type="Sprite2D" parent="." unique_id=422116725]
+position = Vector2(9546, 1568.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D599" type="Sprite2D" parent="." unique_id=848840628]
+position = Vector2(9782, 1569.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D600" type="Sprite2D" parent="." unique_id=10728848]
+position = Vector2(8597.5, 1576)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D601" type="Sprite2D" parent="." unique_id=1377783628]
+position = Vector2(8833.5, 1577)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D602" type="Sprite2D" parent="." unique_id=21653775]
+position = Vector2(9070, 1572.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D603" type="Sprite2D" parent="." unique_id=309444757]
+position = Vector2(9306, 1573.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D604" type="Sprite2D" parent="." unique_id=553584972]
+position = Vector2(9546, 1568.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D605" type="Sprite2D" parent="." unique_id=883259349]
+position = Vector2(9782, 1569.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D606" type="Sprite2D" parent="." unique_id=242973220]
+position = Vector2(9984.5, -92)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D607" type="Sprite2D" parent="." unique_id=1441590444]
+position = Vector2(10220.5, -91)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D608" type="Sprite2D" parent="." unique_id=242277732]
+position = Vector2(10220.5, -91)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D609" type="Sprite2D" parent="." unique_id=1862878231]
+position = Vector2(10457, -95.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D610" type="Sprite2D" parent="." unique_id=1668617798]
+position = Vector2(10693, -94.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D611" type="Sprite2D" parent="." unique_id=1882897520]
+position = Vector2(10933, -99.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D612" type="Sprite2D" parent="." unique_id=1767827410]
+position = Vector2(11169, -98.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D613" type="Sprite2D" parent="." unique_id=1041363812]
+position = Vector2(10001, 313)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D614" type="Sprite2D" parent="." unique_id=1842432869]
+position = Vector2(10237, 314)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D615" type="Sprite2D" parent="." unique_id=55498590]
+position = Vector2(10473.5, 309.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D616" type="Sprite2D" parent="." unique_id=519076791]
+position = Vector2(10709.5, 310.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D617" type="Sprite2D" parent="." unique_id=1122795588]
+position = Vector2(10949.5, 305.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D618" type="Sprite2D" parent="." unique_id=2034269702]
+position = Vector2(11185.5, 306.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D619" type="Sprite2D" parent="." unique_id=1818821076]
+position = Vector2(10001, 313)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D620" type="Sprite2D" parent="." unique_id=465211493]
+position = Vector2(10237, 314)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D621" type="Sprite2D" parent="." unique_id=1241111456]
+position = Vector2(10473.5, 309.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D622" type="Sprite2D" parent="." unique_id=925074441]
+position = Vector2(10709.5, 310.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D623" type="Sprite2D" parent="." unique_id=591806230]
+position = Vector2(10949.5, 305.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D624" type="Sprite2D" parent="." unique_id=234492015]
+position = Vector2(11185.5, 306.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D625" type="Sprite2D" parent="." unique_id=1517599902]
+position = Vector2(10005, 735)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D626" type="Sprite2D" parent="." unique_id=1453038311]
+position = Vector2(10241, 736)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D627" type="Sprite2D" parent="." unique_id=96648639]
+position = Vector2(10477.5, 731.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D628" type="Sprite2D" parent="." unique_id=210195011]
+position = Vector2(10713.5, 732.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D629" type="Sprite2D" parent="." unique_id=833968463]
+position = Vector2(10953.5, 727.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D630" type="Sprite2D" parent="." unique_id=578458288]
+position = Vector2(11189.5, 728.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D631" type="Sprite2D" parent="." unique_id=380233226]
+position = Vector2(10005, 735)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D632" type="Sprite2D" parent="." unique_id=1035110039]
+position = Vector2(10241, 736)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D633" type="Sprite2D" parent="." unique_id=1092696915]
+position = Vector2(10477.5, 731.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D634" type="Sprite2D" parent="." unique_id=149028704]
+position = Vector2(10713.5, 732.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D635" type="Sprite2D" parent="." unique_id=159597102]
+position = Vector2(10953.5, 727.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D636" type="Sprite2D" parent="." unique_id=742371084]
+position = Vector2(11189.5, 728.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D637" type="Sprite2D" parent="." unique_id=230512956]
+position = Vector2(10018, 1161)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D638" type="Sprite2D" parent="." unique_id=2047255374]
+position = Vector2(10254, 1162)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D639" type="Sprite2D" parent="." unique_id=1173305033]
+position = Vector2(10490.5, 1157.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D640" type="Sprite2D" parent="." unique_id=1798274968]
+position = Vector2(10726.5, 1158.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D641" type="Sprite2D" parent="." unique_id=1792094194]
+position = Vector2(10966.5, 1153.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D642" type="Sprite2D" parent="." unique_id=1974302473]
+position = Vector2(11202.5, 1154.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D643" type="Sprite2D" parent="." unique_id=811330986]
+position = Vector2(10018, 1161)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D644" type="Sprite2D" parent="." unique_id=348213059]
+position = Vector2(10254, 1162)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D645" type="Sprite2D" parent="." unique_id=31304989]
+position = Vector2(10490.5, 1157.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D646" type="Sprite2D" parent="." unique_id=2024263130]
+position = Vector2(10726.5, 1158.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D647" type="Sprite2D" parent="." unique_id=1566733506]
+position = Vector2(10966.5, 1153.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D648" type="Sprite2D" parent="." unique_id=452744357]
+position = Vector2(11202.5, 1154.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D649" type="Sprite2D" parent="." unique_id=646800376]
+position = Vector2(10018, 1566)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D650" type="Sprite2D" parent="." unique_id=639649022]
+position = Vector2(10254, 1567)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D651" type="Sprite2D" parent="." unique_id=753429465]
+position = Vector2(10490.5, 1562.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D652" type="Sprite2D" parent="." unique_id=429913755]
+position = Vector2(10726.5, 1563.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D653" type="Sprite2D" parent="." unique_id=1270486212]
+position = Vector2(10966.5, 1558.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D654" type="Sprite2D" parent="." unique_id=814397980]
+position = Vector2(11202.5, 1559.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D655" type="Sprite2D" parent="." unique_id=489200535]
+position = Vector2(10018, 1566)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D656" type="Sprite2D" parent="." unique_id=1287066968]
+position = Vector2(10254, 1567)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D657" type="Sprite2D" parent="." unique_id=1029750658]
+position = Vector2(10490.5, 1562.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D658" type="Sprite2D" parent="." unique_id=560924046]
+position = Vector2(10726.5, 1563.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D659" type="Sprite2D" parent="." unique_id=328504680]
+position = Vector2(10966.5, 1558.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D660" type="Sprite2D" parent="." unique_id=740456627]
+position = Vector2(11202.5, 1559.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D661" type="Sprite2D" parent="." unique_id=1676163606]
+position = Vector2(5748, 2010)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D662" type="Sprite2D" parent="." unique_id=166674138]
+position = Vector2(5984, 2011)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D663" type="Sprite2D" parent="." unique_id=1972362721]
+position = Vector2(5984, 2011)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D664" type="Sprite2D" parent="." unique_id=715593963]
+position = Vector2(6220.5, 2006.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D665" type="Sprite2D" parent="." unique_id=798267434]
+position = Vector2(6456.5, 2007.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D666" type="Sprite2D" parent="." unique_id=1428279412]
+position = Vector2(6696.5, 2002.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D667" type="Sprite2D" parent="." unique_id=665294393]
+position = Vector2(6932.5, 2003.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D668" type="Sprite2D" parent="." unique_id=266052134]
+position = Vector2(5764.5, 2415)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D669" type="Sprite2D" parent="." unique_id=514156235]
+position = Vector2(6000.5, 2416)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D670" type="Sprite2D" parent="." unique_id=743083296]
+position = Vector2(6237, 2411.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D671" type="Sprite2D" parent="." unique_id=2029901881]
+position = Vector2(6473, 2412.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D672" type="Sprite2D" parent="." unique_id=1175010074]
+position = Vector2(6713, 2407.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D673" type="Sprite2D" parent="." unique_id=1470846385]
+position = Vector2(6949, 2408.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D674" type="Sprite2D" parent="." unique_id=853329408]
+position = Vector2(5764.5, 2415)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D675" type="Sprite2D" parent="." unique_id=1121166432]
+position = Vector2(6000.5, 2416)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D676" type="Sprite2D" parent="." unique_id=1450107088]
+position = Vector2(6237, 2411.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D677" type="Sprite2D" parent="." unique_id=1384010311]
+position = Vector2(6473, 2412.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D678" type="Sprite2D" parent="." unique_id=1496983313]
+position = Vector2(6713, 2407.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D679" type="Sprite2D" parent="." unique_id=1976219072]
+position = Vector2(6949, 2408.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D680" type="Sprite2D" parent="." unique_id=1084300667]
+position = Vector2(5768.5, 2837)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D681" type="Sprite2D" parent="." unique_id=2080920906]
+position = Vector2(6004.5, 2838)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D682" type="Sprite2D" parent="." unique_id=273748757]
+position = Vector2(6241, 2833.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D683" type="Sprite2D" parent="." unique_id=290824774]
+position = Vector2(6477, 2834.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D684" type="Sprite2D" parent="." unique_id=683523536]
+position = Vector2(6717, 2829.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D685" type="Sprite2D" parent="." unique_id=929090093]
+position = Vector2(6953, 2830.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D686" type="Sprite2D" parent="." unique_id=438546584]
+position = Vector2(5768.5, 2837)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D687" type="Sprite2D" parent="." unique_id=534413307]
+position = Vector2(6004.5, 2838)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D688" type="Sprite2D" parent="." unique_id=1107932316]
+position = Vector2(6241, 2833.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D689" type="Sprite2D" parent="." unique_id=1501502302]
+position = Vector2(6477, 2834.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D690" type="Sprite2D" parent="." unique_id=1250204450]
+position = Vector2(6717, 2829.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D691" type="Sprite2D" parent="." unique_id=1107071043]
+position = Vector2(6953, 2830.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D692" type="Sprite2D" parent="." unique_id=42048989]
+position = Vector2(5781.5, 3263)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D693" type="Sprite2D" parent="." unique_id=767123689]
+position = Vector2(6017.5, 3264)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D694" type="Sprite2D" parent="." unique_id=1247579267]
+position = Vector2(6254, 3259.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D695" type="Sprite2D" parent="." unique_id=399227586]
+position = Vector2(6490, 3260.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D696" type="Sprite2D" parent="." unique_id=508869275]
+position = Vector2(6730, 3255.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D697" type="Sprite2D" parent="." unique_id=1929678436]
+position = Vector2(6966, 3256.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D698" type="Sprite2D" parent="." unique_id=1649503642]
+position = Vector2(5781.5, 3263)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D699" type="Sprite2D" parent="." unique_id=172177132]
+position = Vector2(6017.5, 3264)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D700" type="Sprite2D" parent="." unique_id=1150859741]
+position = Vector2(6254, 3259.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D701" type="Sprite2D" parent="." unique_id=764148859]
+position = Vector2(6490, 3260.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D702" type="Sprite2D" parent="." unique_id=100958047]
+position = Vector2(6730, 3255.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D703" type="Sprite2D" parent="." unique_id=1328139651]
+position = Vector2(6966, 3256.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D704" type="Sprite2D" parent="." unique_id=1758378140]
+position = Vector2(5781.5, 3668)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D705" type="Sprite2D" parent="." unique_id=834388329]
+position = Vector2(6017.5, 3669)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D706" type="Sprite2D" parent="." unique_id=131945408]
+position = Vector2(6254, 3664.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D707" type="Sprite2D" parent="." unique_id=616144315]
+position = Vector2(6490, 3665.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D708" type="Sprite2D" parent="." unique_id=378431071]
+position = Vector2(6730, 3660.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D709" type="Sprite2D" parent="." unique_id=678893776]
+position = Vector2(6966, 3661.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D710" type="Sprite2D" parent="." unique_id=11108026]
+position = Vector2(5781.5, 3668)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D711" type="Sprite2D" parent="." unique_id=1666804149]
+position = Vector2(6017.5, 3669)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D712" type="Sprite2D" parent="." unique_id=1578629528]
+position = Vector2(6254, 3664.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D713" type="Sprite2D" parent="." unique_id=1997995487]
+position = Vector2(6490, 3665.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D714" type="Sprite2D" parent="." unique_id=1308464162]
+position = Vector2(6730, 3660.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D715" type="Sprite2D" parent="." unique_id=820635061]
+position = Vector2(6966, 3661.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D716" type="Sprite2D" parent="." unique_id=1579899122]
+position = Vector2(7168.5, 2000)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D717" type="Sprite2D" parent="." unique_id=236505184]
+position = Vector2(7404.5, 2001)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D718" type="Sprite2D" parent="." unique_id=1184109566]
+position = Vector2(7404.5, 2001)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D719" type="Sprite2D" parent="." unique_id=1362853168]
+position = Vector2(7641, 1996.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D720" type="Sprite2D" parent="." unique_id=1318875276]
+position = Vector2(7877, 1997.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D721" type="Sprite2D" parent="." unique_id=1480385650]
+position = Vector2(8117, 1992.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D722" type="Sprite2D" parent="." unique_id=614509617]
+position = Vector2(8353, 1993.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D723" type="Sprite2D" parent="." unique_id=1435566138]
+position = Vector2(7185, 2405)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D724" type="Sprite2D" parent="." unique_id=658626278]
+position = Vector2(7421, 2406)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D725" type="Sprite2D" parent="." unique_id=384077359]
+position = Vector2(7657.5, 2401.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D726" type="Sprite2D" parent="." unique_id=1989597871]
+position = Vector2(7893.5, 2402.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D727" type="Sprite2D" parent="." unique_id=1663559016]
+position = Vector2(8133.5, 2397.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D728" type="Sprite2D" parent="." unique_id=956124498]
+position = Vector2(8369.5, 2398.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D729" type="Sprite2D" parent="." unique_id=1568872029]
+position = Vector2(7185, 2405)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D730" type="Sprite2D" parent="." unique_id=243509789]
+position = Vector2(7421, 2406)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D731" type="Sprite2D" parent="." unique_id=836972134]
+position = Vector2(7657.5, 2401.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D732" type="Sprite2D" parent="." unique_id=219126568]
+position = Vector2(7893.5, 2402.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D733" type="Sprite2D" parent="." unique_id=1710958218]
+position = Vector2(8133.5, 2397.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D734" type="Sprite2D" parent="." unique_id=2034721791]
+position = Vector2(8369.5, 2398.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D735" type="Sprite2D" parent="." unique_id=1067088420]
+position = Vector2(7189, 2827)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D736" type="Sprite2D" parent="." unique_id=1546885115]
+position = Vector2(7425, 2828)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D737" type="Sprite2D" parent="." unique_id=1880522899]
+position = Vector2(7661.5, 2823.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D738" type="Sprite2D" parent="." unique_id=1825281690]
+position = Vector2(7897.5, 2824.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D739" type="Sprite2D" parent="." unique_id=1152280811]
+position = Vector2(8137.5, 2819.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D740" type="Sprite2D" parent="." unique_id=1187256404]
+position = Vector2(8373.5, 2820.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D741" type="Sprite2D" parent="." unique_id=198473927]
+position = Vector2(7189, 2827)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D742" type="Sprite2D" parent="." unique_id=1416475511]
+position = Vector2(7425, 2828)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D743" type="Sprite2D" parent="." unique_id=1571826165]
+position = Vector2(7661.5, 2823.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D744" type="Sprite2D" parent="." unique_id=1259073452]
+position = Vector2(7897.5, 2824.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D745" type="Sprite2D" parent="." unique_id=876913137]
+position = Vector2(8137.5, 2819.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D746" type="Sprite2D" parent="." unique_id=798772263]
+position = Vector2(8373.5, 2820.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D747" type="Sprite2D" parent="." unique_id=448517340]
+position = Vector2(7202, 3253)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D748" type="Sprite2D" parent="." unique_id=247011594]
+position = Vector2(7438, 3254)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D749" type="Sprite2D" parent="." unique_id=1551677248]
+position = Vector2(7674.5, 3249.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D750" type="Sprite2D" parent="." unique_id=1545353766]
+position = Vector2(7910.5, 3250.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D751" type="Sprite2D" parent="." unique_id=1090603951]
+position = Vector2(8150.5, 3245.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D752" type="Sprite2D" parent="." unique_id=2018769957]
+position = Vector2(8386.5, 3246.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D753" type="Sprite2D" parent="." unique_id=1155795503]
+position = Vector2(7202, 3253)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D754" type="Sprite2D" parent="." unique_id=1079677772]
+position = Vector2(7438, 3254)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D755" type="Sprite2D" parent="." unique_id=1263990664]
+position = Vector2(7674.5, 3249.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D756" type="Sprite2D" parent="." unique_id=936412427]
+position = Vector2(7910.5, 3250.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D757" type="Sprite2D" parent="." unique_id=115122986]
+position = Vector2(8150.5, 3245.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D758" type="Sprite2D" parent="." unique_id=1859632078]
+position = Vector2(8386.5, 3246.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D759" type="Sprite2D" parent="." unique_id=591328797]
+position = Vector2(7202, 3658)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D760" type="Sprite2D" parent="." unique_id=279049900]
+position = Vector2(7438, 3659)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D761" type="Sprite2D" parent="." unique_id=169710727]
+position = Vector2(7674.5, 3654.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D762" type="Sprite2D" parent="." unique_id=1889001309]
+position = Vector2(7910.5, 3655.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D763" type="Sprite2D" parent="." unique_id=518346426]
+position = Vector2(8150.5, 3650.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D764" type="Sprite2D" parent="." unique_id=1398112350]
+position = Vector2(8386.5, 3651.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D765" type="Sprite2D" parent="." unique_id=745034566]
+position = Vector2(7202, 3658)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D766" type="Sprite2D" parent="." unique_id=789911275]
+position = Vector2(7438, 3659)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D767" type="Sprite2D" parent="." unique_id=1338988191]
+position = Vector2(7674.5, 3654.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D768" type="Sprite2D" parent="." unique_id=1032269258]
+position = Vector2(7910.5, 3655.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D769" type="Sprite2D" parent="." unique_id=1084852438]
+position = Vector2(8150.5, 3650.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D770" type="Sprite2D" parent="." unique_id=1385150847]
+position = Vector2(8386.5, 3651.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D771" type="Sprite2D" parent="." unique_id=901997295]
+position = Vector2(8606, 1977)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D772" type="Sprite2D" parent="." unique_id=170944452]
+position = Vector2(8842, 1978)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D773" type="Sprite2D" parent="." unique_id=753779843]
+position = Vector2(8842, 1978)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D774" type="Sprite2D" parent="." unique_id=120742160]
+position = Vector2(9078.5, 1973.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D775" type="Sprite2D" parent="." unique_id=684106555]
+position = Vector2(9314.5, 1974.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D776" type="Sprite2D" parent="." unique_id=1459693215]
+position = Vector2(9554.5, 1969.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D777" type="Sprite2D" parent="." unique_id=1882914414]
+position = Vector2(9790.5, 1970.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D778" type="Sprite2D" parent="." unique_id=1768230054]
+position = Vector2(8622.5, 2382)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D779" type="Sprite2D" parent="." unique_id=1611299677]
+position = Vector2(8858.5, 2383)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D780" type="Sprite2D" parent="." unique_id=543424074]
+position = Vector2(9095, 2378.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D781" type="Sprite2D" parent="." unique_id=1901649348]
+position = Vector2(9331, 2379.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D782" type="Sprite2D" parent="." unique_id=37094897]
+position = Vector2(9571, 2374.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D783" type="Sprite2D" parent="." unique_id=1745949565]
+position = Vector2(9807, 2375.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D784" type="Sprite2D" parent="." unique_id=1410803960]
+position = Vector2(8622.5, 2382)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D785" type="Sprite2D" parent="." unique_id=1510499294]
+position = Vector2(8858.5, 2383)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D786" type="Sprite2D" parent="." unique_id=965909602]
+position = Vector2(9095, 2378.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D787" type="Sprite2D" parent="." unique_id=170590229]
+position = Vector2(9331, 2379.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D788" type="Sprite2D" parent="." unique_id=1492661120]
+position = Vector2(9571, 2374.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D789" type="Sprite2D" parent="." unique_id=1217152965]
+position = Vector2(9807, 2375.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D790" type="Sprite2D" parent="." unique_id=233731889]
+position = Vector2(8626.5, 2804)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D791" type="Sprite2D" parent="." unique_id=1595131867]
+position = Vector2(8862.5, 2805)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D792" type="Sprite2D" parent="." unique_id=1983138178]
+position = Vector2(9099, 2800.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D793" type="Sprite2D" parent="." unique_id=330118843]
+position = Vector2(9335, 2801.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D794" type="Sprite2D" parent="." unique_id=2037111774]
+position = Vector2(9575, 2796.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D795" type="Sprite2D" parent="." unique_id=1454054889]
+position = Vector2(9811, 2797.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D796" type="Sprite2D" parent="." unique_id=380926061]
+position = Vector2(8626.5, 2804)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D797" type="Sprite2D" parent="." unique_id=793793969]
+position = Vector2(8862.5, 2805)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D798" type="Sprite2D" parent="." unique_id=898009937]
+position = Vector2(9099, 2800.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D799" type="Sprite2D" parent="." unique_id=706625922]
+position = Vector2(9335, 2801.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D800" type="Sprite2D" parent="." unique_id=86255254]
+position = Vector2(9575, 2796.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D801" type="Sprite2D" parent="." unique_id=1025149096]
+position = Vector2(9811, 2797.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D802" type="Sprite2D" parent="." unique_id=1716229193]
+position = Vector2(8639.5, 3230)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D803" type="Sprite2D" parent="." unique_id=1724044780]
+position = Vector2(8875.5, 3231)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D804" type="Sprite2D" parent="." unique_id=1490683372]
+position = Vector2(9112, 3226.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D805" type="Sprite2D" parent="." unique_id=288620944]
+position = Vector2(9348, 3227.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D806" type="Sprite2D" parent="." unique_id=1242414102]
+position = Vector2(9588, 3222.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D807" type="Sprite2D" parent="." unique_id=1851301483]
+position = Vector2(9824, 3223.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D808" type="Sprite2D" parent="." unique_id=1467029919]
+position = Vector2(8639.5, 3230)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D809" type="Sprite2D" parent="." unique_id=279051915]
+position = Vector2(8875.5, 3231)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D810" type="Sprite2D" parent="." unique_id=1309135324]
+position = Vector2(9112, 3226.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D811" type="Sprite2D" parent="." unique_id=183995802]
+position = Vector2(9348, 3227.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D812" type="Sprite2D" parent="." unique_id=1777573971]
+position = Vector2(9588, 3222.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D813" type="Sprite2D" parent="." unique_id=1629880966]
+position = Vector2(9824, 3223.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D814" type="Sprite2D" parent="." unique_id=1895510302]
+position = Vector2(8639.5, 3635)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D815" type="Sprite2D" parent="." unique_id=1823360047]
+position = Vector2(8875.5, 3636)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D816" type="Sprite2D" parent="." unique_id=1719598019]
+position = Vector2(9112, 3631.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D817" type="Sprite2D" parent="." unique_id=1794848123]
+position = Vector2(9348, 3632.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D818" type="Sprite2D" parent="." unique_id=1603999721]
+position = Vector2(9588, 3627.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D819" type="Sprite2D" parent="." unique_id=1739280563]
+position = Vector2(9824, 3628.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D820" type="Sprite2D" parent="." unique_id=971438001]
+position = Vector2(8639.5, 3635)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D821" type="Sprite2D" parent="." unique_id=138673883]
+position = Vector2(8875.5, 3636)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D822" type="Sprite2D" parent="." unique_id=1893102039]
+position = Vector2(9112, 3631.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D823" type="Sprite2D" parent="." unique_id=1825112667]
+position = Vector2(9348, 3632.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D824" type="Sprite2D" parent="." unique_id=372430182]
+position = Vector2(9588, 3627.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D825" type="Sprite2D" parent="." unique_id=132434494]
+position = Vector2(9824, 3628.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D826" type="Sprite2D" parent="." unique_id=359985396]
+position = Vector2(10026.5, 1967)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D827" type="Sprite2D" parent="." unique_id=1446653689]
+position = Vector2(10262.5, 1968)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D828" type="Sprite2D" parent="." unique_id=907445971]
+position = Vector2(10262.5, 1968)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D829" type="Sprite2D" parent="." unique_id=411188098]
+position = Vector2(10499, 1963.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D830" type="Sprite2D" parent="." unique_id=1193855246]
+position = Vector2(10735, 1964.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D831" type="Sprite2D" parent="." unique_id=1187843783]
+position = Vector2(10975, 1959.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D832" type="Sprite2D" parent="." unique_id=1520904740]
+position = Vector2(11211, 1960.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D833" type="Sprite2D" parent="." unique_id=32335607]
+position = Vector2(10043, 2372)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D834" type="Sprite2D" parent="." unique_id=1076798007]
+position = Vector2(10279, 2373)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D835" type="Sprite2D" parent="." unique_id=135353661]
+position = Vector2(10515.5, 2368.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D836" type="Sprite2D" parent="." unique_id=1981519664]
+position = Vector2(10751.5, 2369.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D837" type="Sprite2D" parent="." unique_id=1411207903]
+position = Vector2(10991.5, 2364.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D838" type="Sprite2D" parent="." unique_id=526566182]
+position = Vector2(11227.5, 2365.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D839" type="Sprite2D" parent="." unique_id=1666104575]
+position = Vector2(10043, 2372)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D840" type="Sprite2D" parent="." unique_id=75919253]
+position = Vector2(10279, 2373)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D841" type="Sprite2D" parent="." unique_id=1844202987]
+position = Vector2(10515.5, 2368.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D842" type="Sprite2D" parent="." unique_id=2035517837]
+position = Vector2(10751.5, 2369.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D843" type="Sprite2D" parent="." unique_id=292829091]
+position = Vector2(10991.5, 2364.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D844" type="Sprite2D" parent="." unique_id=1074548657]
+position = Vector2(11227.5, 2365.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D845" type="Sprite2D" parent="." unique_id=1494728454]
+position = Vector2(10047, 2794)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D846" type="Sprite2D" parent="." unique_id=2071213182]
+position = Vector2(10283, 2795)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D847" type="Sprite2D" parent="." unique_id=1162953741]
+position = Vector2(10519.5, 2790.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D848" type="Sprite2D" parent="." unique_id=1448533512]
+position = Vector2(10755.5, 2791.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D849" type="Sprite2D" parent="." unique_id=645249907]
+position = Vector2(10995.5, 2786.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D850" type="Sprite2D" parent="." unique_id=606311573]
+position = Vector2(11231.5, 2787.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D851" type="Sprite2D" parent="." unique_id=594865595]
+position = Vector2(10047, 2794)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D852" type="Sprite2D" parent="." unique_id=739663446]
+position = Vector2(10283, 2795)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D853" type="Sprite2D" parent="." unique_id=1147766311]
+position = Vector2(10519.5, 2790.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D854" type="Sprite2D" parent="." unique_id=2016176821]
+position = Vector2(10755.5, 2791.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D855" type="Sprite2D" parent="." unique_id=1949349190]
+position = Vector2(10995.5, 2786.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D856" type="Sprite2D" parent="." unique_id=583670574]
+position = Vector2(11231.5, 2787.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D857" type="Sprite2D" parent="." unique_id=1111915841]
+position = Vector2(10060, 3220)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D858" type="Sprite2D" parent="." unique_id=1906949967]
+position = Vector2(10296, 3221)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D859" type="Sprite2D" parent="." unique_id=939339178]
+position = Vector2(10532.5, 3216.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D860" type="Sprite2D" parent="." unique_id=341590997]
+position = Vector2(10768.5, 3217.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D861" type="Sprite2D" parent="." unique_id=1921720589]
+position = Vector2(11008.5, 3212.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D862" type="Sprite2D" parent="." unique_id=2094020083]
+position = Vector2(11244.5, 3213.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D863" type="Sprite2D" parent="." unique_id=1514820195]
+position = Vector2(10060, 3220)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D864" type="Sprite2D" parent="." unique_id=1228162054]
+position = Vector2(10296, 3221)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D865" type="Sprite2D" parent="." unique_id=721131296]
+position = Vector2(10532.5, 3216.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D866" type="Sprite2D" parent="." unique_id=371838749]
+position = Vector2(10768.5, 3217.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D867" type="Sprite2D" parent="." unique_id=343569856]
+position = Vector2(11008.5, 3212.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D868" type="Sprite2D" parent="." unique_id=354278862]
+position = Vector2(11244.5, 3213.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D869" type="Sprite2D" parent="." unique_id=698802362]
+position = Vector2(10060, 3625)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D870" type="Sprite2D" parent="." unique_id=1929175672]
+position = Vector2(10296, 3626)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D871" type="Sprite2D" parent="." unique_id=608185325]
+position = Vector2(10532.5, 3621.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D872" type="Sprite2D" parent="." unique_id=937077908]
+position = Vector2(10768.5, 3622.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D873" type="Sprite2D" parent="." unique_id=1080172454]
+position = Vector2(11008.5, 3617.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D874" type="Sprite2D" parent="." unique_id=667257744]
+position = Vector2(11244.5, 3618.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D875" type="Sprite2D" parent="." unique_id=2053502461]
+position = Vector2(10060, 3625)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D876" type="Sprite2D" parent="." unique_id=452011296]
+position = Vector2(10296, 3626)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D877" type="Sprite2D" parent="." unique_id=1143232629]
+position = Vector2(10532.5, 3621.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D878" type="Sprite2D" parent="." unique_id=363515057]
+position = Vector2(10768.5, 3622.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D879" type="Sprite2D" parent="." unique_id=1294595005]
+position = Vector2(11008.5, 3617.5)
+texture = ExtResource("1_m0bit")
+
+[node name="Sprite2D880" type="Sprite2D" parent="." unique_id=501765057]
+position = Vector2(11244.5, 3618.5)
+texture = ExtResource("1_m0bit")

@@ -4,16 +4,95 @@
 [ext_resource type="Script" uid="uid://ch00ybv8ii4k6" path="res://game.gd" id="1_feb5d"]
 [ext_resource type="PackedScene" uid="uid://bsy2fmxucumkl" path="res://text_label.tscn" id="2_e2o6t"]
 [ext_resource type="Theme" uid="uid://yrja03slxarm" path="res://the_theme.tres" id="3_7jktm"]
+[ext_resource type="FontFile" uid="uid://biy517hmx57eg" path="res://sprites/augiepixel.ttf" id="4_7jktm"]
 [ext_resource type="PackedScene" uid="uid://dkwyhlyk8akfi" path="res://graph_percentage.tscn" id="4_fc0e3"]
+[ext_resource type="PackedScene" uid="uid://dm6sgyix3nhcv" path="res://lots_doors.tscn" id="7_eow3j"]
+[ext_resource type="Texture2D" uid="uid://bxdyfl0tgqbw5" path="res://sprites/car.png" id="8_j5wjh"]
+[ext_resource type="Texture2D" uid="uid://b8iuncpatlcw" path="res://sprites/goat.png" id="9_vef74"]
+[ext_resource type="PackedScene" uid="uid://dbt06clyy2iu5" path="res://end.tscn" id="10_hve3p"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gkkqu"]
+bg_color = Color(0.4509804, 0.4509804, 0.4509804, 1)
+skew = Vector2(0.1, 0)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.4509804, 0.4509804, 0.4509804, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_c4wbh"]
+bg_color = Color(1, 1, 1, 1)
+skew = Vector2(0.1, 0)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.4509804, 0.4509804, 0.4509804, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dhwgf"]
+bg_color = Color(0, 0, 0, 1)
+skew = Vector2(0.1, 0)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.4509804, 0.4509804, 0.4509804, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7jktm"]
+bg_color = Color(1, 1, 1, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.4509804, 0.4509804, 0.4509804, 1)
+corner_radius_top_left = 100
+corner_radius_top_right = 20
+corner_radius_bottom_right = 100
+corner_radius_bottom_left = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_eow3j"]
+bg_color = Color(0.4509804, 0.4509804, 0.4509804, 1)
+corner_radius_top_left = 100
+corner_radius_top_right = 20
+corner_radius_bottom_right = 100
+corner_radius_bottom_left = 20
+
+[sub_resource type="Theme" id="Theme_eow3j"]
+Button/colors/font_color = Color(0, 0, 0, 1)
+Button/fonts/font = ExtResource("4_7jktm")
+Button/styles/hover = SubResource("StyleBoxFlat_gkkqu")
+Button/styles/normal = SubResource("StyleBoxFlat_c4wbh")
+Button/styles/pressed = SubResource("StyleBoxFlat_dhwgf")
+ProgressBar/colors/font_color = Color(0, 0, 0, 1)
+ProgressBar/colors/font_outline_color = Color(1, 1, 1, 1)
+ProgressBar/fonts/font = ExtResource("4_7jktm")
+ProgressBar/styles/background = SubResource("StyleBoxFlat_7jktm")
+ProgressBar/styles/fill = SubResource("StyleBoxFlat_eow3j")
+RichTextLabel/colors/default_color = Color(0, 0, 0, 1)
+RichTextLabel/constants/line_separation = 8
+RichTextLabel/font_sizes/normal_font_size = 19
+RichTextLabel/fonts/normal_font = ExtResource("4_7jktm")
 
 [node name="Game" type="Node2D" unique_id=1086401340]
 script = ExtResource("1_feb5d")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1976637049]
-offset_left = -214.0
-offset_top = -114.0
-offset_right = 1495.0
-offset_bottom = 896.0
+offset_left = -276.0
+offset_top = -155.0
+offset_right = 1433.0
+offset_bottom = 855.0
 mouse_filter = 2
 
 [node name="Text" parent="." unique_id=2000205447 instance=ExtResource("2_e2o6t")]
@@ -21,11 +100,10 @@ offset_bottom = 193.0
 theme = ExtResource("3_7jktm")
 
 [node name="Doors" parent="." unique_id=833252768 instance=ExtResource("1_80nbo")]
-visible = false
-offset_left = 322.0
-offset_top = 184.99998
-offset_right = 1122.0
-offset_bottom = 731.0
+offset_left = 293.0
+offset_top = 221.0
+offset_right = 1093.0
+offset_bottom = 767.0
 scale = Vector2(0.5700894, 0.5700894)
 theme = ExtResource("3_7jktm")
 metadata/_edit_use_anchors_ = true
@@ -33,9 +111,9 @@ metadata/_edit_use_anchors_ = true
 [node name="Goat" type="Button" parent="." unique_id=773420660]
 visible = false
 offset_left = 497.00006
-offset_top = 526.00006
+offset_top = 561.00006
 offset_right = 586.00006
-offset_bottom = 557.00006
+offset_bottom = 592.00006
 scale = Vector2(1.2741481, 1.2741481)
 mouse_filter = 1
 theme = ExtResource("3_7jktm")
@@ -44,9 +122,9 @@ text = "Open goat"
 [node name="Switch" type="Button" parent="." unique_id=1270247573]
 visible = false
 offset_left = 423.0
-offset_top = 525.0
+offset_top = 560.0
 offset_right = 531.0
-offset_bottom = 556.0
+offset_bottom = 591.0
 scale = Vector2(1.3075418, 1.3075418)
 mouse_filter = 1
 theme = ExtResource("3_7jktm")
@@ -55,26 +133,87 @@ text = "Switch doors"
 [node name="Stay" type="Button" parent="." unique_id=32922359]
 visible = false
 offset_left = 595.0
-offset_top = 525.0
+offset_top = 560.0
 offset_right = 719.0
-offset_bottom = 556.0
+offset_bottom = 591.0
 scale = Vector2(1.3075418, 1.3075418)
 mouse_filter = 1
 theme = ExtResource("3_7jktm")
 text = "Don't switch doors"
 
-[node name="GraphPercentage" parent="." unique_id=1248325978 instance=ExtResource("4_fc0e3")]
+[node name="Start" type="Button" parent="." unique_id=1080374336]
 visible = false
-offset_left = 164.0
-offset_top = 554.0
-offset_right = 204.0
-offset_bottom = 594.0
+offset_left = 106.0
+offset_top = 559.0
+offset_right = 214.0
+offset_bottom = 590.0
+scale = Vector2(1.3075418, 1.3075418)
 mouse_filter = 1
 theme = ExtResource("3_7jktm")
+text = "Start
+"
 
+[node name="Stop" type="Button" parent="." unique_id=1062910449]
+visible = false
+offset_left = 278.0
+offset_top = 559.0
+offset_right = 402.0
+offset_bottom = 590.0
+scale = Vector2(1.3075418, 1.3075418)
+mouse_filter = 1
+theme = ExtResource("3_7jktm")
+text = "Stop
+"
+
+[node name="Reset" type="Button" parent="." unique_id=319089110]
+visible = false
+offset_left = 503.0
+offset_top = 559.0
+offset_right = 627.0
+offset_bottom = 590.0
+scale = Vector2(1.3075418, 1.3075418)
+mouse_filter = 1
+theme = ExtResource("3_7jktm")
+text = "reset
+"
+
+[node name="GraphPercentage" parent="." unique_id=1248325978 instance=ExtResource("4_fc0e3")]
+visible = false
+offset_left = 770.0
+offset_top = 562.0
+offset_right = 810.0
+offset_bottom = 602.0
+mouse_filter = 1
+theme = SubResource("Theme_eow3j")
+
+[node name="LotsDoors" parent="." unique_id=960594267 instance=ExtResource("7_eow3j")]
+visible = false
+position = Vector2(102.00001, 287)
+scale = Vector2(0.085, 0.085)
+
+[node name="Car" type="Sprite2D" parent="." unique_id=72057920]
+visible = false
+position = Vector2(560, 428.00003)
+scale = Vector2(1.6666667, 1.6666666)
+texture = ExtResource("8_j5wjh")
+
+[node name="Goat2" type="Sprite2D" parent="." unique_id=132865034]
+visible = false
+position = Vector2(560, 428.00003)
+scale = Vector2(1.6666667, 1.6666666)
+texture = ExtResource("9_vef74")
+
+[node name="End" parent="." unique_id=1874946372 instance=ExtResource("10_hve3p")]
+visible = false
+
+[connection signal="chosen" from="Doors" to="." method="_on_doors_chosen"]
 [connection signal="door_selected" from="Doors" to="." method="_on_doors_door_selected"]
 [connection signal="goat_opened" from="Doors" to="." method="_on_doors_goat_opened"]
 [connection signal="pressed" from="Goat" to="Doors" method="_on_button_pressed"]
 [connection signal="pressed" from="Switch" to="Doors" method="_on_button_2_pressed"]
 [connection signal="pressed" from="Stay" to="Doors" method="_on_button_3_pressed"]
 [connection signal="replacing_by" from="Stay" to="Doors" method="_on_button_3_replacing_by"]
+[connection signal="pressed" from="Start" to="." method="_on_start_pressed"]
+[connection signal="pressed" from="Stop" to="." method="_on_stop_pressed"]
+[connection signal="pressed" from="Reset" to="." method="_on_reset_pressed"]
+[connection signal="replacing_by" from="Reset" to="Doors" method="_on_button_3_replacing_by"]

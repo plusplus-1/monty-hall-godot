@@ -1,4 +1,4 @@
-The Monty Hall paradox:
+[wave]The Monty Hall paradox[/wave]
 You are on a game show with three doors. The rules are very simple, you get whatever is behind the door you pick. Behind one of the doors there is a car, but behind the other two there are goats.
 When you pick a door, the host opens one of the other two doors, revealing a goat behind it. Then the host asks you one very simple question: "Would you like to switch your door?"
 This is the Monty Hall problem, a classic paradox which tricks our intuition. The problem is named after Monty Hall, who hosted the show "Let's make a deal" which used setups similar to the one shown before.

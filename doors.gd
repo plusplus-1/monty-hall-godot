@@ -4,11 +4,12 @@ var selected_door: Door = null
 var goat_door:Door = null
 var car_door:Door = null
 
-signal goat_opened
+signal goat_opened(goat)
 var door_opened: bool = false
 var choice_made:bool = false
 
 signal door_selected
+signal chosen
 
 @onready var doors: Array= get_tree().get_nodes_in_group("door")
 # Called when the node enters the scene tree for the first time.
@@ -61,7 +62,8 @@ func open_goat_door():
 	if selected_door in goats:
 		goats.erase(selected_door)
 	goat_door = goats.pick_random()._open()
-	goat_opened.emit()
+	goat_opened.emit(goat_door)
+	
 func switch(switched):
 	if not door_opened or choice_made:
 		return
@@ -106,11 +108,12 @@ func _on_button_pressed():
 
 func _on_button_2_pressed() -> void:
 	switch(true)
-
+	chosen.emit()
 
 func _on_button_3_pressed() -> void:
 	switch(false)
-
+	chosen.emit()
+	
 func _open_all():
 	for i in doors:
 		i._open()

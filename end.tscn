@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://dbt06clyy2iu5"]
+
+[ext_resource type="Theme" uid="uid://yrja03slxarm" path="res://the_theme.tres" id="1_75yvt"]
+[ext_resource type="Texture2D" uid="uid://bxdyfl0tgqbw5" path="res://sprites/car.png" id="2_jclhh"]
+[ext_resource type="Script" uid="uid://doccxvyauk7cj" path="res://rich_text_label.gd" id="2_m3e5g"]
+[ext_resource type="Texture2D" uid="uid://c20rgo2qqm5qy" path="res://sprites/door.png" id="3_m3e5g"]
+[ext_resource type="Texture2D" uid="uid://b8iuncpatlcw" path="res://sprites/goat.png" id="4_u6pt3"]
+
+[node name="End" type="Node2D" unique_id=1874946372]
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=1003217732]
+offset_left = 121.0
+offset_top = 144.0
+offset_right = 1014.0
+offset_bottom = 480.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme = ExtResource("1_75yvt")
+bbcode_enabled = true
+text = "[wave]Hope you enjoyed![/wave]
+
+Made for the explorables challenge
+
+art inspired by nicky case
+
+scribble font made by augie  (find it in [url=https://jamegam.hackclub.com/]jame gam FAq[/url])"
+fit_content = true
+autowrap_mode = 0
+horizontal_alignment = 1
+script = ExtResource("2_m3e5g")
+
+[node name="Car" type="Sprite2D" parent="." unique_id=1867018414]
+position = Vector2(134.99998, 316)
+rotation = -0.2617994
+scale = Vector2(0.5579653, 0.5579653)
+texture = ExtResource("2_jclhh")
+
+[node name="Door" type="Sprite2D" parent="." unique_id=1218976101]
+position = Vector2(1016, 192)
+rotation = 0.2617994
+scale = Vector2(0.54977375, 0.54977375)
+texture = ExtResource("3_m3e5g")
+
+[node name="Goat" type="Sprite2D" parent="." unique_id=1945878001]
+position = Vector2(199.6784, 129.82559)
+rotation = 0.2617994
+scale = Vector2(0.57936937, 0.57936937)
+texture = ExtResource("4_u6pt3")
+
+[connection signal="meta_clicked" from="RichTextLabel" to="RichTextLabel" method="_on_meta_clicked"]
