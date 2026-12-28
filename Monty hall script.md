@@ -6,7 +6,8 @@ Our intuition tells us that it shouldn't matter wether we change the door or not
 But in reality, this is actually false. In fact, our odds get significantly better, they double! But why isn’t it 50%?
 It all relies on the fact that the opened door is not random, the host would never open the door with the car.
 When you pick a door there are two possibilities: you either pick a door with a goat or a door with the car.
-In the first scenario, the door you picked had a goat behind, so one of the other two doors would have a goat and the other one would have the car. Because we know the host can’t open the door with the car, the host can only open the door with the goat. In this situation, switching doors makes you win.
+In the first scenario, the door you picked had a goat behind, so one of the other two doors would have a goat and the other one would have the car.
+Because we know the host can’t open the door with the car, the host can only open the door with the goat. In this situation, switching doors makes you win.
 In the second one, the door you picked had the car, so the other two doors would have goats, so the host would open any those two doors and in this situation, switching doors makes you loose.
 Since two out of three times you are going to pick a goat, two out of three times switching doors wins and therefore changing makes you win 2/3 of the time versus 1/3 of not changing.
 Check it out yourself! Just pick a door, and choose either door.

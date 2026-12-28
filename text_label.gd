@@ -4,6 +4,8 @@ const MONTY_HALL_SCRIPT = "res://Monty hall script.md"
 var whole_text
 var paragraphs
 
+signal text_changed
+
 var index: int = 0:
 	set(value):
 		index = clamp(value,0,paragraphs.size() - 1)
@@ -30,7 +32,8 @@ func update_text():
 	text = paragraphs[index]
 	tween.stop()
 	create_tween().tween_property(self,"modulate",modulate_og,0.2)
-
+	text_changed.emit(index)
+	
 func _on_next_pressed() -> void:
 	index += 1
 	update_text()

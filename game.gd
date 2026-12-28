@@ -12,7 +12,7 @@ var stay_count:int = 0
 var count:int = 0
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	pass # Replace with function body.
+	$Text/Text_label.connect("text_changed",_on_text_changed)
 
 func _unhandled_input(event: InputEvent) -> void:
 	if event.is_action_pressed("ui_left"):
@@ -30,6 +30,7 @@ func _run_auto():
 		return
 	running = true
 	doors._disable_anims()
+	doors.mouse_filter=Control.MOUSE_FILTER_STOP
 	doors.shuffle_prizes()
 	doors._on_door_selected(get_tree().get_nodes_in_group("door").pick_random())
 	doors.open_goat_door()
@@ -46,3 +47,7 @@ func _run_auto():
 		return
 	doors._enable_anims()
 	doors.shuffle_prizes()
+	doors.mouse_filter=Control.MOUSE_FILTER_PASS
+
+
+func _on_text_changed()

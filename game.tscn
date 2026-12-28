@@ -3,12 +3,15 @@
 [ext_resource type="PackedScene" uid="uid://bm88ngtvvb1n7" path="res://doors.tscn" id="1_80nbo"]
 [ext_resource type="Script" uid="uid://ch00ybv8ii4k6" path="res://game.gd" id="1_feb5d"]
 [ext_resource type="PackedScene" uid="uid://bsy2fmxucumkl" path="res://text_label.tscn" id="2_e2o6t"]
+[ext_resource type="Theme" uid="uid://yrja03slxarm" path="res://the_theme.tres" id="3_7jktm"]
 [ext_resource type="PackedScene" uid="uid://dkwyhlyk8akfi" path="res://graph_percentage.tscn" id="4_fc0e3"]
 
 [node name="Game" type="Node2D" unique_id=1086401340]
 script = ExtResource("1_feb5d")
 
 [node name="Text" parent="." unique_id=2000205447 instance=ExtResource("2_e2o6t")]
+offset_bottom = 193.0
+theme = ExtResource("3_7jktm")
 
 [node name="Doors" parent="." unique_id=833252768 instance=ExtResource("1_80nbo")]
 offset_left = 322.0
@@ -16,6 +19,7 @@ offset_top = 184.99998
 offset_right = 1122.0
 offset_bottom = 731.0
 scale = Vector2(0.5700894, 0.5700894)
+theme = ExtResource("3_7jktm")
 metadata/_edit_use_anchors_ = true
 
 [node name="Button" type="Button" parent="." unique_id=773420660]
@@ -24,6 +28,7 @@ offset_top = 538.0
 offset_right = 603.0
 offset_bottom = 569.0
 mouse_filter = 1
+theme = ExtResource("3_7jktm")
 text = "Open goat"
 
 [node name="Button2" type="Button" parent="." unique_id=1270247573]
@@ -32,6 +37,7 @@ offset_top = 540.0
 offset_right = 733.0
 offset_bottom = 571.0
 mouse_filter = 1
+theme = ExtResource("3_7jktm")
 text = "Switch doors"
 
 [node name="Button3" type="Button" parent="." unique_id=32922359]
@@ -40,6 +46,7 @@ offset_top = 540.0
 offset_right = 859.0
 offset_bottom = 571.0
 mouse_filter = 1
+theme = ExtResource("3_7jktm")
 text = "Don't switch doors"
 
 [node name="GraphPercentage" parent="." unique_id=1248325978 instance=ExtResource("4_fc0e3")]
@@ -48,6 +55,7 @@ offset_top = 554.0
 offset_right = 204.0
 offset_bottom = 594.0
 mouse_filter = 1
+theme = ExtResource("3_7jktm")
 
 [connection signal="pressed" from="Button" to="Doors" method="_on_button_pressed"]
 [connection signal="pressed" from="Button2" to="Doors" method="_on_button_2_pressed"]
