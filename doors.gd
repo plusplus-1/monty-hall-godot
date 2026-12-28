@@ -59,14 +59,15 @@ func switch(switched):
 	
 	choice_made = true
 	
-	var aux = doors
-	aux.pop_at(goat_door.get_index())
+	var aux = doors.duplicate()
+	aux.erase(goat_door)
 	if switched:
 		
-		aux.pop_at(selected_door.get_index())
+		aux.erase(selected_door)
 		
 		return aux[0]._open() == car_door
-	else:
+	if not switched:
+		print(selected_door)
 		return selected_door._open() == car_door
 		
 func _reset():
@@ -77,8 +78,12 @@ func _reset():
 	door_opened = false
 	choice_made = false
 	
+	shuffle_prizes()
+	
 	for door in doors:
 		door._close()
+		door.remove_from_group("car")
+		door.remove_from_group("goat")
 	
 func _on_button_pressed():
 	if door_opened:

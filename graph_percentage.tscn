@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://dkwyhlyk8akfi"]
+
+[ext_resource type="Script" uid="uid://b8win0474fgwk" path="res://graph_percentage.gd" id="1_lfl6f"]
+
+[node name="GraphPercentage" type="Control" unique_id=1248325978]
+layout_mode = 3
+anchors_preset = 0
+offset_left = -2.0
+offset_top = 1.0
+offset_right = 38.0
+offset_bottom = 41.0
+script = ExtResource("1_lfl6f")
+
+[node name="Switching" type="ProgressBar" parent="." unique_id=489057658]
+layout_mode = 0
+offset_right = 317.0
+offset_bottom = 27.0
+
+[node name="Staying" type="ProgressBar" parent="." unique_id=484687272]
+layout_mode = 0
+offset_top = 35.0
+offset_right = 317.0
+offset_bottom = 62.0
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=1464122247]
+layout_mode = 0
+offset_left = -123.00001
+offset_top = -8.0
+offset_right = -48.000008
+offset_bottom = 38.0
+scale = Vector2(1.55, 1.55)
+text = "Switching
+Staying"
+fit_content = true
+autowrap_mode = 0
+horizontal_alignment = 2

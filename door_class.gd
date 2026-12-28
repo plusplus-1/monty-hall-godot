@@ -26,10 +26,11 @@ var prize : String = "goat":
 				self.add_to_group("goat")
 			_: 
 				img = GOAT
-				push_error("Prize set to invalid value: %d" %value)
+				push_error("Prize set to invalid value: %s" %value)
 				
 		prize_img.texture = img
 		prize_img.scale = img_scale * Vector2.ONE
+		prize = value
 
 var mouse_inside: bool = false
 
