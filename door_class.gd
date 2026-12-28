@@ -20,11 +20,15 @@ var prize : String = "goat":
 			"car":
 				img = CAR
 				img_scale = 0.7
-				self.add_to_group("car")
+				if is_in_group("goat"):
+					remove_from_group("goat")
+				add_to_group("car")
 			"goat":
 				img = GOAT
 				img_scale = 0.9
-				self.add_to_group("goat")
+				if is_in_group("car"):
+					remove_from_group("car")
+				add_to_group("goat")
 			_: 
 				img = GOAT
 				push_error("Prize set to invalid value: %s" %value)

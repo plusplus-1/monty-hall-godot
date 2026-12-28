@@ -94,10 +94,7 @@ func _reset():
 			i._hide_arrow()
 			i._close()
 	
-	for door in doors:
-		door._close()
-		door.remove_from_group("car")
-		door.remove_from_group("goat")
+	_close_all()
 	
 	shuffle_prizes()
 	
