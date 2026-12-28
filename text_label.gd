@@ -1,6 +1,6 @@
 extends RichTextLabel
 
-const MONTY_HALL_SCRIPT = "res://Monty hall script.md"
+const MONTY_HALL_SCRIPT = "res://script.txt"
 var whole_text
 var paragraphs
 

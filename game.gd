@@ -15,7 +15,7 @@ signal reset
 var actions:Array[Callable]=[
 	func():
 		$Goat3.show()
-		#$start_text.show()
+		$start_text.show()
 		$Text.get_child(0).hide()
 		$Text.get_child(1).hide()
 		create_tween().tween_property(text,"scale",Vector2.ONE*2,0.2)
