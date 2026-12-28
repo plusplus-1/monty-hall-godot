@@ -3,6 +3,20 @@ extends Node2D
 
 @onready var doors: HBoxContainer = $Doors
 @onready var graph: Control = $GraphPercentage
+@onready var text:RichTextLabel = $Text/Text_label
+
+@onready var og_pos = text.global_position
+
+var actions:Array[Callable]=[
+	func():
+		create_tween().tween_property(text,"scale",Vector2.ONE*2,0.2)
+		
+		create_tween().tween_property(text,"global_position",get_viewport_rect().get_center()-Vector2(400,100),0.2),
+	func():
+		create_tween().tween_property(text,"scale",Vector2.ONE,0.2)
+		create_tween().tween_property(text,"global_position",og_pos,0.2),
+	
+]
 
 var playing = false
 var running = false
@@ -13,6 +27,8 @@ var count:int = 0
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	$Text/Text_label.connect("text_changed",_on_text_changed)
+	await get_tree().physics_frame
+	_on_text_changed(0)
 
 func _unhandled_input(event: InputEvent) -> void:
 	if event.is_action_pressed("ui_left"):
@@ -50,4 +66,6 @@ func _run_auto():
 	doors.mouse_filter=Control.MOUSE_FILTER_PASS
 
 
-func _on_text_changed()
+func _on_text_changed(index):
+	if actions[index]:
+		actions[index].call()

@@ -17,6 +17,6 @@ Now it might be clearer that the chances of you picking the car were practically
 From a mathematical point, this proof might be complete, but if this is so simple, Monty Hall would be gifting cars for good.
 In the actual show, Monty Hall played psycological tricks on the contestants. Imagine you know all of this and you are going to make your choice: he reveals a goat and offers you to switch doors.
 But then the host suddenly offers us money to not change our door. Now, it looks clearer than ever that the other door contains the car, but when you switch doors the car isn't there, he just tricked you.
-In our minds, with all the emotion and the information, that offer doesn't feel like a bluff, making you end up staring at a goat realizing it was all just a big bluff.
+In our minds, with all the emotion and the information, that offer doesn't feel like a bluff, making you end up staring at a goat making it all seem like a big joke.
 Knowing this, you might accept the deal with the host on another round, but in the end he can do whatever he considers best.
 So although we know what is the best choice mathematically, the host can add another layer of complexity and uncertainity with those tricks and offers.

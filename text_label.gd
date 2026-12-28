@@ -4,7 +4,7 @@ const MONTY_HALL_SCRIPT = "res://Monty hall script.md"
 var whole_text
 var paragraphs
 
-signal text_changed
+signal text_changed(index)
 
 var index: int = 0:
 	set(value):
@@ -22,7 +22,8 @@ func _ready() -> void:
 	
 	
 	text = paragraphs[index]
-	
+	get_parent().get_child(0).hide()
+	get_parent().get_child(1).hide()
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func update_text():
