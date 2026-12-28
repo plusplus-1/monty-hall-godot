@@ -14,6 +14,7 @@ signal reset
 
 var actions:Array[Callable]=[
 	func():
+		$start_text.show()
 		$Text.get_child(0).hide()
 		$Text.get_child(1).hide()
 		create_tween().tween_property(text,"scale",Vector2.ONE*2,0.2)
@@ -22,6 +23,7 @@ var actions:Array[Callable]=[
 		for door in get_tree().get_nodes_in_group("door"):
 			door._close(),
 	func():
+		$start_text.hide()
 		create_tween().tween_property(text,"scale",Vector2.ONE,0.2)
 		await create_tween().tween_property(text,"global_position",og_pos,0.2).finished
 		$Text.get_child(0).show()
@@ -36,10 +38,11 @@ var actions:Array[Callable]=[
 			i._hide_arrow()
 		,
 	func():
+		doors.shuffle_prizes()
 		for door in get_tree().get_nodes_in_group("door"):
 			door._close()
 		await get_tree().create_timer(0.6).timeout
-		doors.shuffle_prizes(),
+		,
 	func(): 
 		$Switch.hide()
 		$Stay.hide(),
@@ -67,7 +70,13 @@ var actions:Array[Callable]=[
 		await get_tree().create_timer(1).timeout
 		doors._open_all()
 		,
-	func(): pass,
+	func():
+		doors._on_door_selected(get_tree().get_nodes_in_group("car")[0]._open())
+		await goat_pressed
+		if page_index != 11:
+			return
+		await get_tree().create_timer(1).timeout
+		doors._open_all(),
 	func():
 		_reset_count()
 		$Start.hide()
@@ -94,6 +103,7 @@ var actions:Array[Callable]=[
 			actions[12].call()
 		,
 	func():
+		$Doors.show()
 		$LotsDoors.hide()
 		$Goat.hide()
 		$Switch.hide()
@@ -201,8 +211,9 @@ func _on_doors_door_selected() -> void:
 		$Stay.show()
 
 
-func _on_doors_goat_opened() -> void:
+func _on_doors_goat_opened(goat) -> void:
 	goat_pressed.emit()
+	
 	
 
 
@@ -212,8 +223,8 @@ func _on_doors_chosen() -> void:
 
 func _on_reset_pressed() -> void:
 	doors._reset()
-	doors.shuffle_prizes()
 	reset.emit()
+	doors.shuffle_prizes()
 
 
 func _on_start_pressed() -> void:

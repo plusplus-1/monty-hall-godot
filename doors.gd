@@ -93,12 +93,13 @@ func _reset():
 	for i in get_tree().get_nodes_in_group("door"):
 			i._hide_arrow()
 			i._close()
-	shuffle_prizes()
 	
 	for door in doors:
 		door._close()
 		door.remove_from_group("car")
 		door.remove_from_group("goat")
+	
+	shuffle_prizes()
 	
 func _on_button_pressed():
 	if door_opened:

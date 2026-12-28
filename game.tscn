@@ -143,10 +143,10 @@ text = "Don't switch doors"
 
 [node name="Start" type="Button" parent="." unique_id=1080374336]
 visible = false
-offset_left = 106.0
-offset_top = 559.0
-offset_right = 214.0
-offset_bottom = 590.0
+offset_left = 402.0
+offset_top = 561.0
+offset_right = 510.0
+offset_bottom = 592.0
 scale = Vector2(1.3075418, 1.3075418)
 mouse_filter = 1
 theme = ExtResource("3_7jktm")
@@ -155,10 +155,10 @@ text = "Start
 
 [node name="Stop" type="Button" parent="." unique_id=1062910449]
 visible = false
-offset_left = 278.0
-offset_top = 559.0
-offset_right = 402.0
-offset_bottom = 590.0
+offset_left = 574.0
+offset_top = 561.0
+offset_right = 698.0
+offset_bottom = 592.0
 scale = Vector2(1.3075418, 1.3075418)
 mouse_filter = 1
 theme = ExtResource("3_7jktm")
@@ -179,10 +179,11 @@ text = "reset
 
 [node name="GraphPercentage" parent="." unique_id=1248325978 instance=ExtResource("4_fc0e3")]
 visible = false
-offset_left = 770.0
-offset_top = 562.0
-offset_right = 810.0
-offset_bottom = 602.0
+offset_left = 394.00003
+offset_top = 174.0
+offset_right = 434.00003
+offset_bottom = 214.0
+scale = Vector2(1.5, 1.5)
 mouse_filter = 1
 theme = SubResource("Theme_eow3j")
 
@@ -205,6 +206,20 @@ texture = ExtResource("9_vef74")
 
 [node name="End" parent="." unique_id=1874946372 instance=ExtResource("10_hve3p")]
 visible = false
+
+[node name="start_text" type="RichTextLabel" parent="." unique_id=1431974117]
+offset_left = 175.0
+offset_top = 408.0
+offset_right = 947.0
+offset_bottom = 686.0
+mouse_filter = 2
+theme = ExtResource("3_7jktm")
+bbcode_enabled = true
+text = "[tornado radius=10 freq=3]Click anywhere to start[/tornado]"
+fit_content = true
+autowrap_mode = 0
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [connection signal="chosen" from="Doors" to="." method="_on_doors_chosen"]
 [connection signal="door_selected" from="Doors" to="." method="_on_doors_door_selected"]
