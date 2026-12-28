@@ -52,22 +52,17 @@ corner_radius_bottom_left = 5
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7jktm"]
 bg_color = Color(1, 1, 1, 1)
-border_width_left = 3
-border_width_top = 3
-border_width_right = 3
-border_width_bottom = 3
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
 border_color = Color(0.4509804, 0.4509804, 0.4509804, 1)
 corner_radius_top_left = 100
 corner_radius_top_right = 20
 corner_radius_bottom_right = 100
-corner_radius_bottom_left = 20
+corner_radius_bottom_left = 2
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_eow3j"]
-bg_color = Color(0.4509804, 0.4509804, 0.4509804, 1)
-corner_radius_top_left = 100
-corner_radius_top_right = 20
-corner_radius_bottom_right = 100
-corner_radius_bottom_left = 20
 
 [sub_resource type="Theme" id="Theme_eow3j"]
 Button/colors/font_color = Color(0, 0, 0, 1)
@@ -86,21 +81,18 @@ RichTextLabel/font_sizes/normal_font_size = 19
 RichTextLabel/fonts/normal_font = ExtResource("4_7jktm")
 
 [node name="Game" type="Node2D" unique_id=1086401340]
-position = Vector2(102, 9)
 script = ExtResource("1_feb5d")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1976637049]
-offset_left = -162.0
-offset_top = -160.0
-offset_right = 1547.0
-offset_bottom = 850.0
+offset_left = -276.0
+offset_top = -157.0
+offset_right = 1433.0
+offset_bottom = 853.0
 mouse_filter = 2
 
 [node name="Text" parent="." unique_id=2000205447 instance=ExtResource("2_e2o6t")]
-offset_left = 114.0
-offset_top = -5.0
-offset_right = 1266.0
-offset_bottom = 188.0
+offset_top = -2.0
+offset_bottom = 191.0
 theme = ExtResource("3_7jktm")
 
 [node name="Doors" parent="." unique_id=833252768 instance=ExtResource("1_80nbo")]
@@ -210,7 +202,7 @@ scale = Vector2(1.6666667, 1.6666666)
 texture = ExtResource("9_vef74")
 
 [node name="Goat3" type="Sprite2D" parent="." unique_id=141289134]
-position = Vector2(670, 322)
+position = Vector2(556, 325)
 scale = Vector2(1.6666667, 1.6666666)
 texture = ExtResource("9_vef74")
 

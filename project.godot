@@ -19,6 +19,8 @@ config/icon="uid://b8iuncpatlcw"
 
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
+window/main_scene=""
+window/icon="res://icon.svg"
 
 [gui]
 
