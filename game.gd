@@ -40,10 +40,7 @@ var actions:Array[Callable]=[
 			i._hide_arrow()
 		,
 	func():
-		for door in get_tree().get_nodes_in_group("door"):
-			door._close()
-		await get_tree().create_timer(1).timeout
-		doors.shuffle_prizes()
+		doors._reset()
 		,
 	func(): 
 		$Switch.hide()
@@ -84,9 +81,8 @@ var actions:Array[Callable]=[
 		$Start.hide()
 		$Stop.hide()
 		$GraphPercentage.hide()
-		doors._reset()
-		doors.shuffle_prizes()
 		$Goat.show()
+		doors._reset()
 		await goat_pressed
 		if page_index != 12:
 			return

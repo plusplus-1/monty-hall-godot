@@ -95,7 +95,7 @@ func _reset():
 			i._close()
 	
 	_close_all()
-	
+	await get_tree().create_timer(1).timeout
 	shuffle_prizes()
 	
 func _on_button_pressed():
