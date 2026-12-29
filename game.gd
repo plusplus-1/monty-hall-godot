@@ -40,10 +40,10 @@ var actions:Array[Callable]=[
 			i._hide_arrow()
 		,
 	func():
-		doors.shuffle_prizes()
 		for door in get_tree().get_nodes_in_group("door"):
 			door._close()
-		await get_tree().create_timer(0.6).timeout
+		await get_tree().create_timer(1).timeout
+		doors.shuffle_prizes()
 		,
 	func(): 
 		$Switch.hide()
