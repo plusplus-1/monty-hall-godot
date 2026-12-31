@@ -55,13 +55,12 @@ var actions:Array[Callable]=[
 		,
 	func(): 
 		doors._reset()
-		doors.shuffle_prizes()
 		doors._on_door_selected(get_tree().get_nodes_in_group("goat").pick_random()._open())
 		$Goat.show(),
-	func(): doors.car_door._open(),
+	func():
+		doors.car_door._open(),
 	func(): 
 		doors._reset()
-		doors.shuffle_prizes()
 		doors._on_door_selected(get_tree().get_nodes_in_group("car")[0]._open())
 		await goat_pressed
 		if page_index != 10:
