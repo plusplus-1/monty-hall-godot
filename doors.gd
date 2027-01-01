@@ -82,7 +82,7 @@ func switch(switched):
 		print(selected_door)
 		return selected_door._open() == car_door
 		
-func _reset():
+func _reset(wait:bool):
 	selected_door = null
 	goat_door  = null
 	car_door = null
@@ -95,7 +95,8 @@ func _reset():
 			i._close()
 	
 	_close_all()
-	await get_tree().create_timer(1).timeout
+	if wait:
+		await get_tree().create_timer(1).timeout
 	shuffle_prizes()
 	
 func _on_button_pressed():

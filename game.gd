@@ -7,6 +7,7 @@ extends Node2D
 
 @onready var og_pos = text.global_position
 var page_index = 0
+var prev = false
 
 signal goat_pressed
 signal chosen
@@ -40,27 +41,32 @@ var actions:Array[Callable]=[
 			i._hide_arrow()
 		,
 	func():
-		doors._reset()
+		doors._reset(true)
 		,
 	func(): 
 		$Switch.hide()
 		$Stay.hide(),
 	func(): pass,
 	func(): 
-		doors._reset(),
+		doors._reset(true),
 		
 	func():
 		doors._hide_arrows(),
-	func():$Goat.hide()
+	func():
+		$Goat.hide()
+		doors._reset(true)
 		,
-	func(): 
-		doors._reset()
+	func():
+		doors._close_all()
 		doors._on_door_selected(get_tree().get_nodes_in_group("goat").pick_random()._open())
 		$Goat.show(),
 	func():
 		doors.car_door._open(),
 	func(): 
-		doors._reset()
+		if not prev:
+			await doors._reset(true)
+		else:
+			doors.car_door._close()
 		doors._on_door_selected(get_tree().get_nodes_in_group("car")[0]._open())
 		await goat_pressed
 		if page_index != 10:
@@ -81,7 +87,7 @@ var actions:Array[Callable]=[
 		$Stop.hide()
 		$GraphPercentage.hide()
 		$Goat.show()
-		doors._reset()
+		doors._reset(true)
 		await goat_pressed
 		if page_index != 12:
 			return
@@ -109,7 +115,7 @@ var actions:Array[Callable]=[
 		$GraphPercentage.show()
 		$Start.show()
 		$Stop.show()
-		doors._reset()
+		doors._reset(true)
 		
 		,
 	func():
@@ -180,7 +186,7 @@ func _run_auto():
 	else: stay_count += 1
 	count += 1
 	graph.update(count,switch_count,stay_count)
-	doors._reset()
+	doors._reset(false)
 	running = false
 	if playing:
 		await get_tree().physics_frame
@@ -193,6 +199,10 @@ func _run_auto():
 
 
 func _on_text_changed(index):
+	if page_index > index:
+		prev = true
+	else:
+		prev = false
 	page_index = index
 	if index!=0:
 		first_slide = false
@@ -219,7 +229,7 @@ func _on_doors_chosen() -> void:
 
 
 func _on_reset_pressed() -> void:
-	doors._reset()
+	doors._reset(true)
 	reset.emit()
 	doors.shuffle_prizes()
 
